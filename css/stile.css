@@ -129,11 +129,12 @@ button,input{font:inherit;color:inherit}
 .foglio .nota{position:absolute;font-size:clamp(20px,2.2vw,38px);transform:rotate(-4deg);opacity:0;transition:opacity .4s}
 .foglio .nota.vista{opacity:1}
 .nota-1{right:clamp(16px,4vw,64px);top:clamp(8px,2vw,28px)}
-.firma-hero{position:absolute;left:clamp(12px,2vw,30px);bottom:clamp(10px,2vw,26px);font-size:var(--t-s);color:var(--grigio);font-family:var(--sans)}
-.hero-sotto{display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:var(--s6);align-items:end}
+.firma-hero{margin:0 0 clamp(12px,1.6vw,24px);font:500 var(--t-s)/1.4 var(--sans);color:var(--grigio)}
+/* testo e pulsanti in una colonna, allineati al titolo del foglio */
+.hero-sotto{display:grid;justify-items:start;gap:var(--s5);padding-left:clamp(44px,9vw,150px)}
 .hero-sotto p{font-size:var(--t-l);line-height:1.35;max-width:36ch;margin:0;font-family:var(--serif);font-weight:400}
 .azioni{display:flex;flex-wrap:wrap;gap:var(--s3)}
-@media (max-width:760px){.hero-sotto{grid-template-columns:1fr}.foglio{transform:none}}
+@media (max-width:760px){.hero-sotto{padding-left:0}.foglio{transform:none}}
 @media (max-width:600px){.nota-1{top:-22px;right:8px}}
 
 /* ───────── Le due porte ───────── */
@@ -149,7 +150,6 @@ button,input{font:inherit;color:inherit}
 .porta .testo{position:absolute;left:clamp(20px,3vw,48px);right:clamp(20px,3vw,48px);bottom:clamp(20px,3vw,44px);z-index:1}
 .porta h2{font-size:var(--t-xl);font-style:italic;font-weight:480}
 .porta p{margin:8px 0 0;font-size:17px;opacity:.85}
-.porta .credito{position:absolute;right:12px;top:12px;z-index:1;font-size:12px;opacity:.7}
 @media (max-width:700px){.porte{flex-direction:column;height:auto}.porta{height:52svh;min-height:320px}}
 
 /* ───────── La lettera ───────── */
