@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system · Jekyll e Hyde</title>
+<meta name="claude:search" content="Design system del sito di Elisabetta Carollo, chiamato Jekyll e Hyde: logo a pennino diviso in due, metà a contorno e metà piena, con la goccia; colori carta, bordeaux e oro antico per il giorno, quasi nero caldo per Hyde e per la notte; caratteri Fraunces, Instrument Sans e Caveat; componenti, movimento e tono di voce, con esempi dal vivo.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stile.css">
+<style>
+.ds section{padding:clamp(48px,6vw,96px) 0;border-top:1px solid var(--linea)}
+.ds h2{margin-bottom:16px}
+.ds .giu{color:var(--grigio);max-width:62ch;margin-bottom:32px}
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:20px}
+.tavola{padding:32px;min-height:180px;display:grid;place-items:center;gap:12px;text-align:center}
+.tavola .piccolo{align-self:end}
+.impilato{display:grid;justify-items:center;gap:10px;font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.05}
+.impilato svg{width:44px;color:var(--inchiostro)}
+.campione{border-radius:6px;overflow:hidden;border:1px solid var(--linea)}
+.campione i{display:block;height:110px}
+.campione div{padding:12px 14px;font-size:14px}
+.campione b{display:block;font-size:16px}
+.tipo{display:grid;gap:28px}
+.tipo div{display:grid;grid-template-columns:12em minmax(0,1fr);gap:20px;align-items:baseline;border-bottom:1px solid var(--linea);padding-bottom:20px}
+.vietato{list-style:none;padding:0;display:grid;gap:10px}
+.vietato li::before{content:"✕  ";color:var(--inchiostro);font-weight:700}
+@media (max-width:700px){.tipo div{grid-template-columns:1fr}}
+</style>
+<script>try{var m=localStorage.getItem('tema'),h=new Date().getHours();if(m==='notte'||(!m&&(h<7||h>=19)))document.documentElement.dataset.tema='notte'}catch(e){}</script>
+</head>
+<body>
+<header class="testata">
+  <a class="logo" href="index.html" data-logo aria-label="Home"></a>
+  <div class="comandi"><button class="tondo" id="tema"></button></div>
+</header>
+
+<main class="ds banda" style="padding-top:140px">
+<div class="contenuto">
+  <p class="etichetta">Design system</p>
+  <h1 style="font-size:var(--t-xxl);margin:8px 0 24px">Jekyll e <em>Hyde</em></h1>
+  <p class="giu" style="font-size:20px">Lo studio di una scrittrice dell’Ottocento: carta, ceralacca bordeaux, una stilografica, una candela. Di giorno lavora il dottor Jekyll, composto e luminoso. Basta una goccia e la stanza si spegne: esce Mister Hyde, che scrive al buio.</p>
+
+  <section>
+    <h2>Logo: il pennino diviso</h2>
+    <p class="giu">Un pennino tagliato a metà dalla sua fessura. A sinistra Jekyll, solo il contorno; a destra Hyde, pieno. Sotto, la goccia: d’inchiostro o di pozione. Il simbolo sta da solo o accanto a nome e cognome; il cognome va in corsivo.</p>
+    <div class="griglia">
+      <div class="tavola scheda"><span class="logo" data-logo style="font-size:28px"></span><span class="piccolo">Orizzontale, per testata e firme</span></div>
+      <div class="tavola scheda"><span class="impilato"><span data-pennino></span><span><span data-nome></span><br><em style="font-weight:480" class="cognome-ds"></em></span></span><span class="piccolo">Impilato, per biglietti e copertine</span></div>
+      <div class="tavola scheda"><span data-pennino style="width:64px;color:var(--inchiostro)"></span><span class="piccolo">Solo simbolo, per icone e avatar</span></div>
+      <div class="tavola hyde" style="border-radius:3px"><span class="logo" data-logo style="font-size:28px"></span><span class="piccolo">Nelle stanze di Hyde: simbolo in oro</span></div>
+      <div class="tavola scheda"><img src="img/favicon.svg" alt="Icona del sito" width="72" height="72"><span class="piccolo">Icona del browser e del telefono</span></div>
+    </div>
+    <p class="giu" style="margin-top:24px">Spazio libero intorno al logo: almeno l’altezza del pennino. Misura minima: 16 px di altezza per il simbolo.</p>
+    <ul class="vietato"><li>Non riempire tutte e due le metà: il pennino perde il suo doppio.</li><li>Non ruotare il pennino e non staccare la goccia.</li><li>Non scrivere il nome in maiuscolo.</li></ul>
+  </section>
+
+  <section>
+    <h2>Colori</h2>
+    <p class="giu">Caldi, rustici, un po’ gotici. Il bordeaux è il colore di Elisabetta: firma, pulsanti, ceralacca. L’oro antico lo sostituisce al buio. Di notte la carta si spegne; le stanze di Hyde sono scure a qualsiasi ora.</p>
+    <div class="griglia">
+      <div class="campione"><i style="background:#F3ECE1"></i><div><b>Carta</b>#F3ECE1 · fondo di Jekyll</div></div>
+      <div class="campione"><i style="background:#6E1423"></i><div><b>Bordeaux</b>#6E1423 · colore del marchio, pulsanti, link</div></div>
+      <div class="campione"><i style="background:#5C1020"></i><div><b>Ceralacca</b>#5C1020 · la banda dei contatti, la pozione</div></div>
+      <div class="campione"><i style="background:#D1A852"></i><div><b>Oro antico</b>#D1A852 · accenti nelle stanze di Hyde</div></div>
+      <div class="campione"><i style="background:#1D1614"></i><div><b>Inchiostro bruno</b>#1D1614 · testo del giorno</div></div>
+      <div class="campione"><i style="background:#0E0908"></i><div><b>Hyde</b>#0E0908 · fondo dello scrittoio</div></div>
+    </div>
+    <p class="giu" style="margin-top:24px">Il sito si apre col giorno dalle 7 alle 19 e con la notte nelle altre ore. Il pulsante con la luna o il sole cambia e ricorda la scelta.</p>
+  </section>
+
+  <section>
+    <h2>Caratteri</h2>
+    <div class="tipo">
+      <div><span class="piccolo">Fraunces · titoli, lettere, poesie</span><span style="font-family:var(--serif);font-size:clamp(32px,4vw,56px);line-height:1.1">Scrivo parole che arrivano <em>addosso</em>.</span></div>
+      <div><span class="piccolo">Instrument Sans · interfaccia e testo corrente</span><span style="font-size:19px">Sfoglia il magazine, apri lo scrittoio, rispondi alla missiva. Corpo 17 px, mai sotto i 13 px.</span></div>
+      <div><span class="piccolo">Caveat · note a margine, firma</span><span class="nota" style="font-size:40px">belle per chi?</span></div>
+    </div>
+    <p class="giu" style="margin-top:24px">Quattro misure: titolo grande, titolo, sottotitolo, testo. Nelle stanze di Hyde i titoli passano al corsivo. Tutti i caratteri sono salvati nel sito: niente servizi esterni.</p>
+  </section>
+
+  <section>
+    <h2>Componenti</h2>
+    <div class="griglia">
+      <div class="tavola scheda"><a class="btn" href="#">Pulsante pieno</a><span class="piccolo">Un’azione principale per sezione</span></div>
+      <div class="tavola scheda"><a class="btn vuoto" href="#">Pulsante vuoto</a><span class="piccolo">Azioni secondarie</span></div>
+      <div class="tavola hyde" style="border-radius:3px"><span style="display:flex;gap:8px"><button class="chip" aria-pressed="true">Tutti</button><button class="chip" aria-pressed="false">Poesie</button></span><span class="piccolo">Filtri, nello scrittoio</span></div>
+      <div class="tavola scheda"><span style="font-family:var(--serif);font-size:24px">una <span class="evidenzia">frase giusta</span></span><span class="piccolo">Evidenziatore color oro: il punto che conta</span></div>
+      <div class="tavola scheda"><span style="font-family:var(--serif);font-size:24px">parole <span class="cancella">belle</span> vere</span><span class="piccolo">Il tratto di penna: si corregge, non si cancella</span></div>
+      <div class="tavola scheda"><span class="nota" style="font-size:32px">soprattutto quelle</span><span class="piccolo">Nota a margine, una per blocco</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Movimento</h2>
+    <p class="giu">Ogni movimento imita un gesto di chi scrive. Chi ha chiesto meno animazioni al sistema le vede ferme.</p>
+    <ul class="tappe">
+      <li><b>Penna</b><div>Il cursore è una piuma con il pennino. La scia si assottiglia quando vai veloce e si allarga quando rallenti; nelle stanze di Hyde diventa oro. Un clic lascia una piccola macchia.</div></li>
+      <li><b>Foglio</b><div>In apertura il titolo si scrive, si corregge a penna e arriva al punto.</div></li>
+      <li><b>Lettera</b><div>«Chi sono» si legge in due versioni: scritta oggi o nel 1886, l’anno di Jekyll e Hyde. Cambiando, la carta invecchia.</div></li>
+      <li><b>Pozione</b><div>Scorrendo, una goccia bordeaux cade sulla carta, si allarga e spegne la luce fino al nero di Hyde. Si può sostituire con un video di Higgsfield diviso in fotogrammi.</div></li>
+      <li><b>Magazine</b><div>Le pagine si girano come quelle di una rivista vera.</div></li>
+      <li><b>Macchina da scrivere</b><div>Il visitatore dà una parola, la macchina batte una frase, con il suono dei tasti e il campanello.</div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Voce</h2>
+    <ul class="tappe">
+      <li><b>Jekyll</b><div>Chiaro, preciso, con un obiettivo. Frasi corte, un’idea per frase.</div></li>
+      <li><b>Hyde</b><div>Libero, emotivo, a volte prolisso. Le parole devono arrivare addosso.</div></li>
+      <li><b>Vera</b><div>Solo fatti che si possono dimostrare. Al posto di «appassionata e creativa», un testo da leggere.</div></li>
+      <li><b>Senza cliché</b><div>Niente «a 360 gradi», «mondo di possibilità», «la versione migliore di te».</div></li>
+    </ul>
+  </section>
+</div>
+</main>
+<script src="js/contenuti.js"></script>
+<script src="js/sito.js"></script>
+<script>document.querySelectorAll('.cognome-ds').forEach(e => e.textContent = SITO.cognome)</script>
+</body>
+</html>

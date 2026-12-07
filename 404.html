@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagina non trovata</title>
+<meta name="claude:search" content="Pagina 404 di un portfolio di copywriting: un foglio a righe dice che la pagina è rimasta nella penna e offre uno spunto di scrittura a caso contro il blocco dello scrittore. Carta calda e inchiostro bordeaux.">
+<meta name="robots" content="noindex">
+<base href="/elisabetta-carollo/"><!-- shortcut: serve finché il sito sta su crapanzanowork.github.io/elisabetta-carollo; con il dominio suo diventa <base href="/"> -->
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stile.css">
+<script>try{var m=localStorage.getItem('tema'),h=new Date().getHours();if(m==='notte'||(!m&&(h<7||h>=19)))document.documentElement.dataset.tema='notte'}catch(e){}</script>
+</head>
+<body>
+<header class="testata">
+  <a class="logo" href="index.html" data-logo aria-label="Home"></a>
+  <div class="comandi">
+    <button class="tondo" id="lingua" data-ta="lingua">EN</button>
+    <button class="tondo" id="tema"></button>
+  </div>
+</header>
+<main class="hero" id="main">
+  <div class="contenuto">
+    <div class="foglio" style="font-size:var(--t-xl)">
+      <span class="nota nota-1 vista" aria-hidden="true">404</span>
+      <h1 data-t="404.titolo" style="min-height:0">Questa pagina è rimasta nella penna.</h1>
+      <p style="font-family:var(--sans);font-size:18px;max-width:52ch;margin-top:24px" data-t="404.testo"></p>
+      <p class="nota" id="testo-spunto" aria-live="polite" style="font-size:clamp(26px,2.6vw,40px);min-height:1.2em;margin:16px 0 0"></p>
+    </div>
+    <div class="azioni">
+      <button class="btn" id="spunto" data-t="404.spunto">Dammi uno spunto</button>
+      <a class="btn vuoto" href="index.html" data-t="404.casa">Torna alla home</a>
+    </div>
+  </div>
+</main>
+<script src="js/contenuti.js"></script>
+<script src="js/sito.js"></script>
+</body>
+</html>

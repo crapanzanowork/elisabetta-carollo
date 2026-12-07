@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Portfolio</title>
+<meta name="claude:search" content="Informativa privacy del portfolio di una copywriter, in italiano e in inglese: niente cookie, niente statistiche, solo tema, lingua e versione della lettera salvati nel browser. Pagina di testo semplice su carta calda con accenti bordeaux.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stile.css">
+<script>try{var m=localStorage.getItem('tema'),h=new Date().getHours();if(m==='notte'||(!m&&(h<7||h>=19)))document.documentElement.dataset.tema='notte'}catch(e){}</script>
+</head>
+<body>
+<a class="salta" href="#main" data-t="salta">Vai al contenuto</a>
+<header class="testata">
+  <a class="logo" href="index.html" data-logo aria-label="Home"></a>
+  <div class="comandi">
+    <button class="tondo" id="lingua" data-ta="lingua">EN</button>
+    <button class="tondo" id="tema"></button>
+  </div>
+</header>
+
+<main id="main" class="pagina">
+  <article data-lingua="it">
+    <h1>Privacy, in parole semplici</h1>
+    <p>Questo sito non usa cookie, non conta le visite e non mostra pubblicità. I caratteri tipografici sono salvati sul sito stesso: aprendo le pagine non contatti Google o altri servizi.</p>
+    <h2>Chi è responsabile</h2>
+    <p>Titolare del trattamento: <span data-nomecompleto></span>. Per qualsiasi domanda: <a data-email href="#"></a>.</p>
+    <h2>Cosa resta nel tuo browser</h2>
+    <p>Se scegli il tema chiaro o scuro, la lingua o la versione della lettera, il sito lo ricorda nella memoria del tuo browser (localStorage). Non è un cookie, non viene inviato a nessuno e lo cancelli quando vuoi dalle impostazioni del browser.</p>
+    <h2>Se mi scrivi</h2>
+    <p>Quando mi mandi una mail, anche dal gioco «Dammi un brief», uso il tuo indirizzo e quello che scrivi solo per risponderti. Conservo la conversazione finché serve, e comunque non oltre 24 mesi dall’ultimo messaggio.</p>
+    <h2>Hosting</h2>
+    <p>Il sito è ospitato da GitHub Pages, un servizio di GitHub, Inc. Come tutti i server, registra per motivi di sicurezza dati tecnici delle visite, come l’indirizzo IP, secondo la sua informativa.</p>
+    <h2>Link esterni</h2>
+    <p>I link a LinkedIn e Instagram portano su siti con regole proprie. Nessun loro contenuto viene caricato finché non ci clicchi.</p>
+    <h2>I tuoi diritti</h2>
+    <p>Puoi chiedere di vedere, correggere o cancellare i tuoi dati, e opporti al loro uso (articoli 15–22 del GDPR), scrivendo all’indirizzo qui sopra. Puoi anche presentare reclamo al Garante per la protezione dei dati personali (garanteprivacy.it).</p>
+    <p class="piccolo">Ultimo aggiornamento: 7 dicembre 2026.</p>
+  </article>
+  <article data-lingua="en" hidden>
+    <h1>Privacy, in plain words</h1>
+    <p>This site uses no cookies, counts no visits and shows no ads. The fonts are stored on the site itself: opening these pages does not contact Google or any other service.</p>
+    <h2>Who is responsible</h2>
+    <p>Data controller: <span data-nomecompleto></span>. For any question: <a data-email href="#"></a>.</p>
+    <h2>What stays in your browser</h2>
+    <p>If you pick the light or dark theme, a language or a version of the letter, the site remembers it in your browser’s storage (localStorage). It is not a cookie, it is never sent anywhere and you can clear it any time from your browser settings.</p>
+    <h2>If you write to me</h2>
+    <p>When you email me, including from the “Give me a brief” game, I use your address and your message only to reply. I keep the conversation as long as needed, and no longer than 24 months after the last message.</p>
+    <h2>Hosting</h2>
+    <p>The site is hosted on GitHub Pages, a service of GitHub, Inc. Like every server, it logs technical visit data such as the IP address for security reasons, under its own policy.</p>
+    <h2>External links</h2>
+    <p>Links to LinkedIn and Instagram lead to sites with their own rules. None of their content loads until you click.</p>
+    <h2>Your rights</h2>
+    <p>You can ask to access, correct or delete your data, and object to its use (GDPR articles 15–22), by writing to the address above. You can also complain to the Italian data protection authority (garanteprivacy.it).</p>
+    <p class="piccolo">Last updated: 7 December 2026.</p>
+  </article>
+  <p><a class="btn vuoto" href="index.html" data-t="404.casa">Torna alla home</a></p>
+</main>
+
+<script src="js/contenuti.js"></script>
+<script src="js/sito.js"></script>
+</body>
+</html>

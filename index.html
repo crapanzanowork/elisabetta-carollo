@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><!-- anteprima: togliere al lancio -->
+<title>Elisabetta Carollo · Copywriter e scrittura creativa</title>
+<meta name="claude:search" content="Sito portfolio di Elisabetta Carollo, copywriter e autrice di Taranto, costruito su Jekyll e Hyde: un lato chiaro per il lavoro (magazine sfogliabile, collaborazioni, servizi, percorso, esercizi di tono) e un lato scuro per la scrittura (poesie, racconti, pensieri, una macchina da scrivere e il gioco Jekyll o Hyde). Una goccia di pozione bordeaux spegne la luce scorrendo. Il cursore è una penna con la piuma. Carta, bordeaux e oro antico; italiano e inglese, tema giorno e notte.">
+<meta name="description" content="Elisabetta Carollo, copywriter e scrittura creativa a Taranto. Di giorno copy, articoli e magazine; di notte poesie, racconti e pensieri.">
+<meta name="theme-color" content="#6E1423">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="font/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stile.css">
+<script>/* tema prima del disegno: niente lampo chiaro di notte */try{var m=localStorage.getItem('tema'),h=new Date().getHours();if(m==='notte'||(!m&&(h<7||h>=19)))document.documentElement.dataset.tema='notte'}catch(e){}</script>
+</head>
+<body>
+<a class="salta" href="#main" data-t="salta">Vai al contenuto</a>
+<div class="barra" aria-hidden="true"></div>
+
+<header class="testata">
+  <a class="logo" href="#" data-logo aria-label="Home"></a>
+  <nav id="nav">
+    <a href="#lavoro" data-t="nav.lavoro">Il lavoro</a>
+    <a href="#scrittoio" data-t="nav.scrittura">La scrittura</a>
+    <a href="#chi" data-t="nav.chi">Chi sono</a>
+    <a href="#contatti" data-t="nav.contatti">Contatti</a>
+  </nav>
+  <div class="comandi">
+    <button class="tondo" id="lingua" data-ta="lingua">EN</button>
+    <button class="tondo" id="tema"></button>
+    <button class="tondo menu-btn" id="menu" aria-controls="nav" aria-expanded="false" data-ta="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h11"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Il foglio che si corregge da solo -->
+  <section class="hero">
+    <div class="contenuto">
+      <div class="foglio">
+        <span class="nota nota-1" aria-hidden="true"></span>
+        <h1 id="titolo">Scrivo parole che arrivano addosso.</h1>
+        <span class="firma-hero" data-t="hero.ruolo">Copywriter e scrittura creativa · Taranto</span>
+      </div>
+      <div class="hero-sotto">
+        <p data-t="hero.sotto"></p>
+        <div class="azioni">
+          <a class="btn" href="#lavoro" data-t="nav.lavoro">Il lavoro</a>
+          <a class="btn vuoto" href="#scrittoio" data-t="nav.scrittura">La scrittura</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Le due porte: Jekyll e Hyde -->
+  <section class="porte" aria-label="Jekyll e Hyde">
+    <a class="porta j" href="#lavoro">
+      <img src="img/jekyll.jpg" alt="Elisabetta legge un libro, di profilo, in bianco e nero" width="925" height="616" loading="lazy">
+      <span class="credito" data-t="foto.credito"></span>
+      <span class="testo"><h2 data-t="porta.j"></h2><p data-t="porta.j.sotto"></p></span>
+    </a>
+    <a class="porta h" href="#scrittoio">
+      <img src="img/hyde.jpg" alt="Elisabetta guarda in camera con la mano tra i capelli, rossetto rosso, luce di taglio" width="1225" height="1284" loading="lazy">
+      <span class="testo"><h2 data-t="porta.h"></h2><p data-t="porta.h.sotto"></p></span>
+    </a>
+  </section>
+
+  <!-- Chi sono: la lettera in due versioni -->
+  <section class="banda" id="chi">
+    <div class="contenuto lettera">
+      <div class="lato entra">
+        <h2 data-t="lettera.titolo"></h2>
+        <div class="versioni" role="group" data-ta="lettera.titolo">
+          <button class="chip" data-versione="oggi" data-t="lettera.oggi"></button>
+          <button class="chip" data-versione="epoca" data-t="lettera.epoca"></button>
+        </div>
+        <p class="piccolo" data-t="lettera.nota"></p>
+      </div>
+      <article class="carta-lettera scheda entra" id="lettera" aria-live="polite"></article>
+    </div>
+  </section>
+
+  <!-- Dottor Jekyll: il lavoro -->
+  <section class="banda" id="lavoro">
+    <div class="contenuto">
+      <div class="intesta entra">
+        <div><span class="etichetta" data-t="porta.j"></span><h2 data-t="jekyll.titolo"></h2><p data-t="jekyll.testo"></p></div>
+      </div>
+
+      <div class="rivista">
+        <div class="entra">
+          <span class="etichetta" data-t="rivista.etichetta"></span>
+          <h3 data-t="rivista.titolo"></h3>
+          <p data-t="rivista.testo"></p>
+          <a class="btn vuoto" id="rivista-link" target="_blank" rel="noopener" data-t="rivista.link"></a>
+        </div>
+        <div class="entra">
+          <div class="libro" id="libro" tabindex="0"></div>
+          <div class="sfoglia">
+            <button class="tondo" id="pagina-prima" data-ta="rivista.prima"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <span class="piccolo" id="pagina-n"></span>
+            <button class="tondo" id="pagina-dopo" data-ta="rivista.dopo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="entra" data-t="lavori.titolo" style="margin-bottom:var(--s5)"></h3>
+      <div class="lavori" id="lavori"></div>
+
+      <div class="intesta entra" style="margin:var(--s9) 0 0"><div><h2 data-t="servizi.titolo"></h2><p data-t="servizi.testo"></p></div></div>
+      <div class="servizi" id="servizi" style="margin-top:var(--s6)"></div>
+
+      <div class="percorso">
+        <h2 class="entra" data-t="percorso.titolo"></h2>
+        <ol class="tappe" id="tappe"></ol>
+      </div>
+
+      <div class="esercizi">
+        <article class="esercizio scheda entra">
+          <span class="etichetta" data-t="toni.cursore"></span>
+          <h3 data-t="toni.titolo"></h3>
+          <p class="regola" data-t="toni.testo"></p>
+          <input type="range" id="cursore-tono" min="0" max="5" step="1" data-ta="toni.cursore">
+          <div class="scala" id="scala"></div>
+          <div class="voce" id="voce" aria-live="polite"></div>
+        </article>
+        <article class="esercizio scheda entra">
+          <h3 data-t="forbici.titolo"></h3>
+          <p class="regola" data-t="forbici.regola"></p>
+          <p class="frase-gioco" id="forbici"></p>
+          <p class="esito" id="forbici-esito" aria-live="polite"></p>
+          <div class="fondo"><button class="btn vuoto" id="forbici-avanti" hidden></button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- La goccia: scorrendo, la pozione spegne la luce -->
+  <section class="goccia" id="goccia" aria-hidden="true">
+    <div class="palco">
+      <p class="frase" data-t="goccia.1"></p>
+      <p class="frase chiara" data-t="goccia.2"></p>
+      <p class="frase chiara" data-t="goccia.3"></p>
+    </div>
+  </section>
+
+  <!-- Mister Hyde: lo scrittoio -->
+  <section class="banda hyde" id="scrittoio">
+    <div class="contenuto">
+      <div class="intesta entra">
+        <div><span class="etichetta" data-t="porta.h"></span><h2 data-t="hyde.titolo"></h2><p data-t="hyde.testo"></p></div>
+        <div class="filtri" id="filtri" role="group"></div>
+      </div>
+
+      <article class="romanzo scheda entra">
+        <img src="img/hyde.jpg" alt="" width="1225" height="1284" loading="lazy">
+        <div class="dentro">
+          <span class="etichetta" data-t="romanzo.etichetta"></span>
+          <h3 data-t="romanzo.titolo"></h3>
+          <p data-t="romanzo.testo"></p>
+        </div>
+      </article>
+
+      <div class="cassetto" id="pezzi"></div>
+      <p class="esempio" data-esempio data-t="esempio"></p>
+
+      <div class="giochi">
+        <article class="gioco scheda macchina entra">
+          <h3 data-t="macchina.titolo"></h3>
+          <p class="regola" data-t="macchina.regola"></p>
+          <form id="macchina">
+            <input id="parola" name="parola" autocomplete="off" maxlength="40" data-ta="macchina.campo">
+            <button class="btn" data-t="macchina.scrivi"></button>
+          </form>
+          <div class="foglio-m" id="foglio-m" aria-live="polite"></div>
+        </article>
+        <article class="gioco scheda entra">
+          <h3 data-t="jh.titolo"></h3>
+          <p class="regola" data-t="jh.regola"></p>
+          <p class="frase-jh" id="jh-frase"></p>
+          <div class="coppia" id="jh-scelte"></div>
+          <p class="esito" id="jh-esito" aria-live="polite"></p>
+          <div class="fondo"><span class="punti" id="jh-punti"></span><button class="btn vuoto" id="jh-daccapo" hidden></button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rispondi a questa missiva -->
+  <section class="banda ceralacca" id="contatti">
+    <div class="contenuto contatti entra">
+      <span class="sigillo" data-pennino></span>
+      <h2 data-t="contatti.titolo"></h2>
+      <p data-t="contatti.testo"></p>
+      <a class="mail" data-email></a>
+      <div class="azioni"><button class="btn vuoto" id="copia-mail" data-t="copia.mail"></button></div>
+      <div class="social"><a data-linkedin target="_blank" rel="noopener">LinkedIn</a><a data-instagram target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="piede-sito hyde">
+  <div class="contenuto">
+    <a class="logo" href="#" data-logo aria-label="Home"></a>
+    <nav><a href="privacy.html" data-t="privacy"></a><a href="design-system.html" data-t="ds"></a></nav>
+    <span class="piccolo">© 2026 <span data-nomecompleto></span>. <span data-t="diritti"></span></span>
+  </div>
+</footer>
+
+<dialog class="lettore" id="lettore" aria-label="Lettura">
+  <button class="chip chiudi">Chiudi</button>
+  <div class="dentro"></div>
+</dialog>
+
+<script src="js/contenuti.js"></script>
+<script src="js/sito.js"></script>
+</body>
+</html>
