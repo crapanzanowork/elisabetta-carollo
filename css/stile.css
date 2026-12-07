@@ -72,7 +72,7 @@ button,input{font:inherit;color:inherit}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--inchiostro);background:var(--inchiostro);color:var(--su-inchiostro);font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:transform var(--veloce) var(--curva),background var(--veloce),color var(--veloce)}
 .btn:hover{transform:translateY(-2px);color:var(--su-inchiostro)}
 :root[data-tema=notte] .btn{color:#17110F}
-.btn.vuoto,:root[data-tema=notte] .btn.vuoto{background:transparent;color:var(--inchiostro)}
+.btn.vuoto{background:transparent}.btn.vuoto,:root[data-tema=notte] .btn.vuoto{color:var(--inchiostro)}
 .btn.vuoto:hover{background:var(--inchiostro);color:var(--su-inchiostro)}
 :root[data-tema=notte] .btn.vuoto:hover{color:#17110F}
 .hyde .btn{color:var(--su-inchiostro)}.hyde .btn.vuoto{color:var(--inchiostro)}.hyde .btn.vuoto:hover{color:var(--su-inchiostro)}
