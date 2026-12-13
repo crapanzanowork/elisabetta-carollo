@@ -10,9 +10,10 @@ cd "${0:A:h}"
 
 estrai() { # $1 video, $2 cartella, $3 larghezza
   mkdir -p "$2"
-  # 20 fotogrammi al secondo bastano per lo scorrimento e tengono leggero il sito;
-  # il nero più scuro diventa #0E0908 (--notte), così la fine si unisce alla sezione di Hyde senza stacco
-  ffmpeg -loglevel error -y -i "$1" -vf "fps=20,scale=$3:-2,lutrgb=r='14+val*241/255':g='9+val*246/255':b='8+val*247/255'" -q:v 6 "$2/%04d.jpg"
+  # tutti i 25 fotogrammi al secondo del video (la pagina sfuma anche tra uno e l'altro);
+  # il nero più scuro diventa #0E0908 (--notte) e nell'ultimo secondo l'immagine sfuma tutta in quel colore,
+  # così la fine si unisce alla sezione di Hyde senza stacco
+  ffmpeg -loglevel error -y -i "$1" -vf "fps=25,scale=$3:-2,lutrgb=r='14+val*241/255':g='9+val*246/255':b='8+val*247/255',fade=t=out:st=3.9:d=1.2:color=0x0E0908" -q:v 6 "$2/%04d.jpg"
   ls "$2"/[0-9][0-9][0-9][0-9].jpg | wc -l | tr -d ' '
 }
 

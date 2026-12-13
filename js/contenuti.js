@@ -12,7 +12,7 @@ window.SITO = {
 
   /* Video a scorrimento (Higgsfield): fotogrammi JPG numerati 0001.jpg…
      Finché sono 0 si vede la goccia disegnata dal codice. Vedi media/LEGGIMI.md */
-  video: { fotogrammi: 104, cartella: 'media/fotogrammi/', fotogrammiVerticali: 104, cartellaVerticale: 'media/fotogrammi-verticali/' },
+  video: { fotogrammi: 130, cartella: 'media/fotogrammi/', fotogrammiVerticali: 130, cartellaVerticale: 'media/fotogrammi-verticali/' },
 
   hero: {
     it: { bozza: 'Scrivo parole belle', via: 'belle', nota: 'belle per chi?', finale: 'Scrivo parole che arrivano addosso' },

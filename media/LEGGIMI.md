@@ -2,7 +2,7 @@
 
 In home, tra il lato di Jekyll (il lavoro) e quello di Hyde (lo scrittoio), c'è la scena **«La pozione»**: scorrendo, una goccia bordeaux cade sulla carta, si allarga e spegne la luce fino al quasi nero della sezione di Hyde.
 
-Dal 13/12/2026 la scena usa i fotogrammi del video vero (104 orizzontali, 104 verticali per il telefono), scaricati solo quando chi legge si avvicina alla scena. Se mancano, la disegna il codice (WebGL).
+Dal 13/12/2026 la scena usa i fotogrammi del video vero (130 orizzontali, 130 verticali per il telefono, che finiscono sfumando nel nero della notte), scaricati solo quando chi legge si avvicina alla scena. Se mancano, la disegna il codice (WebGL).
 
 Gli originali (immagini scelte, video MP4, fotogramma finale verticale ritagliato da quello orizzontale) stanno fuori dal sito, in `_Lavori in corso/Portfolio copywriter - Higgsfield`.
 

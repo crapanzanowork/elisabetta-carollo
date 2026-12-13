@@ -216,12 +216,18 @@ if (goccia) {
     const oss = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; oss.disconnect();
       for (let i = 0; i < N; i += 6) carica(i); setTimeout(() => { for (let i = 0; i < N; i++) carica(i) }, 600) }, { rootMargin: '150% 0px' });
     oss.observe(goccia);
+    const pronta = im => im && im.complete && im.naturalWidth;
+    const metti = (im, a) => { const k = Math.max(cv.width / im.naturalWidth, cv.height / im.naturalHeight), w = im.naturalWidth * k, h = im.naturalHeight * k;
+      g.globalAlpha = a; g.drawImage(im, (cv.width - w) / 2, (cv.height - h) / 2, w, h) };
     disegna = () => {
-      cv.width = cv.clientWidth * Math.min(devicePixelRatio, 2); cv.height = cv.clientHeight * Math.min(devicePixelRatio, 2);
-      let i = Math.round(p * (N - 1)); while (i > 0 && !(img[i] && img[i].complete && img[i].naturalWidth)) i--;
-      const im = img[i]; if (!im || !im.naturalWidth) return;
-      const k = Math.max(cv.width / im.naturalWidth, cv.height / im.naturalHeight), w = im.naturalWidth * k, h = im.naturalHeight * k;
-      g.drawImage(im, (cv.width - w) / 2, (cv.height - h) / 2, w, h);
+      const W = Math.round(cv.clientWidth * Math.min(devicePixelRatio, 2)), H = Math.round(cv.clientHeight * Math.min(devicePixelRatio, 2));
+      if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H }
+      // tra due fotogrammi si sfuma dal primo al secondo: lo scorrimento resta morbido anche tra uno e l'altro
+      const f = p * (N - 1); let i = Math.floor(f); while (i > 0 && !pronta(img[i])) i--;
+      if (!pronta(img[i])) return;
+      metti(img[i], 1); const b = img[Math.floor(f) + 1];
+      if (i === Math.floor(f) && pronta(b) && f > i) metti(b, f - i);
+      g.globalAlpha = 1;
     };
   } else {
     const gl = cv.getContext('webgl', { antialias: false, premultipliedAlpha: false });
@@ -273,15 +279,17 @@ void main(){
       };
     }
   }
-  let visibile = false, ultimoT = 0;
+  let visibile = false, ultimoT = 0, ultimoP = -1;
   new IntersectionObserver(([e]) => { visibile = e.isIntersecting; if (visibile) requestAnimationFrame(vivi) }).observe(goccia);
   const fasi = [[.0, .17], [.42, .68], [.74, 1.01]];
   function vivi(tempo) {
     if (!visibile) return;
-    p = progresso();
+    // la scena insegue lo scorrimento invece di saltarci: i colpi di rotella diventano un movimento continuo
+    const q = progresso(); p = calmo || Math.abs(q - p) < .0005 ? q : p + (q - p) * .18;
     if (goccia.classList.contains('buia') !== p > .5) { goccia.classList.toggle('buia', p > .5); testataBuia() }
     frasi.forEach((f, i) => f.classList.toggle('vista', p >= fasi[i][0] && p < fasi[i][1]));
-    if (tempo - ultimoT > 33) { disegna(tempo); ultimoT = tempo }
+    if (N > 0) { if (p !== ultimoP) { disegna(); ultimoP = p } }  // fotogrammi: a ogni schermata, solo se è cambiato qualcosa
+    else if (tempo - ultimoT > 33) { disegna(tempo); ultimoT = tempo }
     requestAnimationFrame(vivi);
   }
   addEventListener('resize', () => disegna(performance.now()));
