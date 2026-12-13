@@ -380,6 +380,13 @@ function scrittoio() {
   osserva();
 }
 disegnatori.push(scrittoio);
+// i testi li scrive Elisabetta dall'area privata /scrivania/: stanno in un file a parte, chiesto sempre fresco
+S.scrittoio = [];
+if ($('#pezzi')) fetch('dati/scrittoio.json', { cache: 'no-cache' }).then(r => r.json()).then(a => {
+  S.scrittoio = a.filter(x => x.pubblicato !== false);
+  $$('[data-esempio]').forEach(el => el.hidden = !S.scrittoio.some(x => x.esempio));
+  scrittoio();
+}).catch(() => {});
 D.addEventListener('click', e => {
   const f = e.target.closest('[data-f]'); if (f) { filtro = f.dataset.f || null; scrittoio(); $$('.pezzo').forEach(el => el.classList.add('vista')) }
   const a = e.target.closest('[data-apri]'); if (a) { e.preventDefault(); apri(a.dataset.apri) }

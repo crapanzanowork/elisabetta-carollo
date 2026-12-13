@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La scrivania · Elisabetta Carollo</title>
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/stile.css">
+<script>try{var m=localStorage.getItem('tema'),h=new Date().getHours();if(m==='notte'||(!m&&(h<7||h>=19)))document.documentElement.dataset.tema='notte'}catch(e){}</script>
+<style>
+[hidden]{display:none!important}
+.scrivania{max-width:860px;margin:0 auto;padding:24px clamp(16px,4vw,40px) 96px}
+.testa{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 0 40px}
+.marchio{font-family:var(--serif);font-size:22px;color:var(--testo);text-decoration:none}
+.scrivania h1{font-family:var(--serif);font-weight:500;font-size:clamp(36px,5vw,56px);line-height:1.1;margin:0 0 16px}
+.scrivania label{display:grid;gap:8px;font-weight:600;font-size:15px;margin:0 0 24px}
+.scrivania label span{font-weight:400;color:var(--grigio)}
+.scrivania input:not([type=checkbox]),.scrivania select,.scrivania textarea{font:inherit;font-weight:400;color:inherit;background:transparent;border:1.5px solid var(--linea);border-radius:12px;padding:12px 16px;min-height:48px;width:100%;box-sizing:border-box}
+.scrivania select option{color:#1D1614}
+.scrivania textarea{font-family:var(--serif);font-size:19px;line-height:1.65;resize:vertical}
+.scrivania input:focus,.scrivania select:focus,.scrivania textarea:focus{outline:none;border-color:var(--inchiostro)}
+.scrivania .spunta{display:flex;align-items:center;gap:12px;font-weight:400;font-size:16px}
+.spunta input{width:22px;height:22px;margin:0;accent-color:var(--inchiostro)}
+.riga{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.riga h1{margin:0}
+#testi{list-style:none;margin:24px 0;padding:0;display:grid;gap:12px}
+.foglietto{display:flex;align-items:stretch;gap:4px;padding:4px}
+.foglietto .apri{flex:1;display:grid;gap:2px;text-align:left;background:none;border:0;padding:12px 16px;cursor:pointer;color:inherit;font:inherit}
+.foglietto b{font-family:var(--serif);font-size:22px;font-weight:500}
+.foglietto .condizione{font-size:14px;color:var(--grigio)}
+.foglietto .sposta{width:44px;border:0;background:none;cursor:pointer;font-size:18px;color:var(--grigio);border-radius:8px}
+.foglietto .sposta:hover:not(:disabled){color:var(--inchiostro)}
+.foglietto .sposta:disabled{opacity:.25;cursor:default}
+.azioni{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.avviso{min-height:1.6em;margin:16px 0 0;color:var(--inchiostro);font-weight:600}
+.spiega{color:var(--grigio);margin:16px 0 0}
+#indietro{margin-bottom:24px}
+</style>
+</head>
+<body>
+<main class="scrivania">
+  <header class="testa">
+    <a class="marchio" href="../">Elisabetta <i>Carollo</i></a>
+    <button class="chip" id="esci" type="button" hidden>Esci</button>
+  </header>
+
+  <section id="porta">
+    <h1>La scrivania</h1>
+    <p>Qui scrivi e pubblichi le tue poesie, i racconti e i pensieri. Si entra con la parola d’ordine che ti ha dato Mattia.</p>
+    <form id="entra">
+      <label>Parola d’ordine <input type="password" id="parola" autocomplete="current-password" required></label>
+      <label class="spunta"><input type="checkbox" id="ricorda" checked> Ricordami su questo dispositivo</label>
+      <button class="btn">Apri la scrivania</button>
+      <p class="avviso" id="avviso-porta" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="elenco" hidden>
+    <div class="riga"><h1>I tuoi testi</h1><button class="btn" id="nuovo" type="button">Nuovo testo</button></div>
+    <p class="spiega">Sul sito compaiono in quest’ordine. Le bozze le vedi solo tu.</p>
+    <ol id="testi"></ol>
+    <p class="avviso" id="avviso-elenco" role="status"></p>
+  </section>
+
+  <section id="foglio" hidden>
+    <form id="modulo">
+      <button type="button" class="chip" id="indietro">← Tutti i testi</button>
+      <label>Che cos’è
+        <select id="tipo"><option value="poesia">Poesia</option><option value="racconto">Racconto</option><option value="pensiero">Pensiero</option></select>
+      </label>
+      <label>Titolo <input id="titolo" required maxlength="120"></label>
+      <label>Testo <textarea id="testo" required rows="18"></textarea></label>
+      <label>Da dove nasce <span>Facoltativo: compare in fondo al testo, come una nota.</span><textarea id="perche" rows="3"></textarea></label>
+      <label class="spunta"><input type="checkbox" id="pubblicato"> Visibile sul sito</label>
+      <div class="azioni"><button class="btn" id="salva">Salva</button><button type="button" class="btn vuoto" id="elimina">Elimina</button></div>
+      <p class="avviso" id="avviso-foglio" role="status"></p>
+    </form>
+  </section>
+</main>
+<script src="scrivania.js"></script>
+</body>
+</html>
