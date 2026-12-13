@@ -218,7 +218,8 @@ input[type=range]{width:100%;accent-color:var(--inchiostro);height:44px}
 
 /* ───────── La goccia (pozione a scorrimento) ───────── */
 .goccia{position:relative;height:340vh;background:var(--notte)}
-.goccia .palco{position:sticky;top:0;height:100svh;overflow:hidden}
+/* alta quanto lo schermo con la barra di Safari ritirata: scorrendo in giù non resta una striscia scoperta sotto la scena */
+.goccia .palco{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
 /* ingresso morbido: il colore della pagina (crema di giorno, scuro di notte) sfuma nella foto e poi scorre via */
 .goccia::before{content:"";position:absolute;top:0;left:0;right:0;height:24vh;background:linear-gradient(var(--carta),transparent);z-index:1;pointer-events:none}
 .goccia canvas{position:absolute;inset:0;width:100%;height:100%}
@@ -226,6 +227,8 @@ input[type=range]{width:100%;accent-color:var(--inchiostro);height:44px}
 .goccia .frase.chiara{color:#F1E4D2;font-style:italic}
 .goccia.video .frase:not(.chiara){color:#1D1614}  /* nel video la carta è sempre crema, anche di notte */
 .goccia .frase.vista{opacity:1;transform:none}
+/* con la barra aperta il fondo della scena sta sotto la barra: le frasi salgono di quanto la barra copre */
+@supports (height:100lvh){.goccia .frase{bottom:calc(16svh + 100lvh - 100svh)}}
 
 /* ───────── Hyde: lo scrittoio ───────── */
 .filtri{display:flex;flex-wrap:wrap;gap:8px}
