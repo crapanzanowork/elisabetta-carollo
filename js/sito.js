@@ -210,6 +210,7 @@ if (goccia) {
   const V = S.video, verticale = innerHeight > innerWidth && V.fotogrammiVerticali > 0, N = verticale ? V.fotogrammiVerticali : V.fotogrammi;
   const cv = D.createElement('canvas'); palco.prepend(cv);
   if (N > 0) {
+    goccia.classList.add('video');
     const g = cv.getContext('2d'), cartella = verticale ? V.cartellaVerticale : V.cartella, img = [];
     const carica = i => { if (!img[i]) { img[i] = new Image(); img[i].src = cartella + String(i + 1).padStart(4, '0') + '.jpg'; img[i].onload = () => disegna() } return img[i] };
     // ~15 MB: si scaricano solo quando la scena è a uno schermo e mezzo di distanza; prima un fotogramma ogni sei, poi tutti
