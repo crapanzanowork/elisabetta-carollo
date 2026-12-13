@@ -139,13 +139,18 @@ async function hero() {
   const [a, via, b, c, punto] = ['.a', '.cancella', '.b', '.c', '.punto'].map(s => $(s, h)), nota = $('.nota-1');
   nota.textContent = H.nota; nota.classList.remove('vista');
   const aCapo = () => c.before(D.createElement('br')); // la seconda riga parte già a capo: niente salti mentre si scrive
+  const caret = $('.caret', h);
   if (calmo) { a.textContent = pre; via.textContent = H.via; via.style.setProperty('--tratto', 1); b.textContent = post; aCapo(); c.textContent = aggiunta; punto.textContent = '.'; nota.classList.add('vista'); return }
-  const scrivi = async (el, s, ms = 55) => { for (const ch of s) { if (mio !== giroHero) return; el.textContent += ch; await dormi(ms + Math.random() * 40) } };
-  await dormi(500); await scrivi(a, pre); await scrivi(via, H.via); await scrivi(b, post);
+  // il titolo intero c'è già, invisibile: le righe sono quelle finali e nessuna parola salta a capo mentre si scrive (sul telefono)
+  const pezzi = [[a, pre], [via, H.via], [b, post], [c, aggiunta]].map(([el, s]) => { el.innerHTML = '<span></span><span class="ombra"></span>'; el.lastChild.textContent = s; return [el, s] });
+  aCapo(); punto.textContent = '.'; punto.classList.add('ombra'); a.firstChild.after(caret);
+  const scrivi = async ([el, s], ms = 55) => { const v = el.firstChild, o = $('.ombra', el); v.after(caret);
+    for (const ch of s) { if (mio !== giroHero) return; v.textContent += ch; o.textContent = s.slice(v.textContent.length); await dormi(ms + Math.random() * 40) } };
+  await dormi(500); await scrivi(pezzi[0]); await scrivi(pezzi[1]); await scrivi(pezzi[2]);
   await dormi(650); if (mio !== giroHero) return;
   via.style.setProperty('--tratto', 1); await dormi(300); nota.classList.add('vista');
-  await dormi(900); aCapo(); await scrivi(c, aggiunta, 48); if (mio !== giroHero) return;
-  await dormi(250); punto.textContent = '.';
+  await dormi(900); await scrivi(pezzi[3], 48); if (mio !== giroHero) return;
+  await dormi(250); punto.after(caret); punto.classList.remove('ombra');
   punto.animate([{ transform: 'scale(2.4)', opacity: 0 }, { transform: 'scale(1)', opacity: 1 }], { duration: 420, easing: 'cubic-bezier(.2,.7,.1,1)' });
 }
 disegnatori.push(hero);

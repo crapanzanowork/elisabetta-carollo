@@ -125,7 +125,8 @@ button,input{font:inherit;color:inherit}
   font-size:var(--t-xxl);border:1px solid var(--linea);border-radius:var(--r);box-shadow:var(--ombra);transform:rotate(-.6deg)}
 .foglio h1{background:repeating-linear-gradient(transparent 0 calc(1.2em - 2px),color-mix(in srgb,var(--inchiostro) 16%,transparent) 0 1.2em);font-size:1em;font-weight:540;line-height:1.2;min-height:2.4em;font-variation-settings:"SOFT" 60,"WONK" 1,"opsz" 144}
 .foglio h1 .punto{color:var(--inchiostro)}
-.foglio .caret{display:inline-block;width:.06em;height:.9em;background:var(--inchiostro);vertical-align:-.08em;margin-left:.04em;animation:cursore 1s steps(1) infinite}
+.foglio .caret{position:relative;animation:cursore 1s steps(1) infinite}.foglio .caret::after{content:"";position:absolute;left:.03em;bottom:-.12em;width:.06em;height:.9em;background:var(--inchiostro)}
+.foglio .ombra{visibility:hidden}
 .foglio .nota{position:absolute;font-size:clamp(20px,2.2vw,38px);transform:rotate(-4deg);opacity:0;transition:opacity .4s}
 .foglio .nota.vista{opacity:1}
 .nota-1{right:clamp(16px,4vw,64px);top:clamp(8px,2vw,28px)}
