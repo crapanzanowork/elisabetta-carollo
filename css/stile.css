@@ -277,6 +277,8 @@ dialog.lettore::backdrop{background:rgba(14,9,8,.7);backdrop-filter:blur(4px)}
 .piede-sito{padding:var(--s7) var(--margine);font-size:15px}
 .piede-sito .contenuto{display:flex;flex-wrap:wrap;gap:var(--s5);justify-content:space-between;align-items:center}
 .piede-sito nav{display:flex;flex-wrap:wrap;gap:var(--s5)}
+.piede-sito .licenza{flex-basis:100%;max-width:75ch;margin:0;line-height:1.55}.piede-sito .licenza a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.lettore .licenza-opera{margin:0;font-size:var(--t-s);color:#A8968A;line-height:1.5}
 
 /* ───────── Penna (cursore) ───────── */
 .ha-penna,.ha-penna *{cursor:none}

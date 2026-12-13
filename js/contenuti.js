@@ -98,7 +98,8 @@ window.SITO = {
       'jh.j': 'Jekyll', 'jh.h': 'Hyde', 'jh.si': 'Giusto.', 'jh.no': 'No: questa era di {c}.', 'jh.fine': '{p} su {n}. Li conosci bene tutti e due.', 'jh.punti': 'Punti', 'jh.daccapo': 'Gioca ancora',
       'contatti.titolo': 'Rispondi a questa missiva', 'contatti.testo': 'Per un progetto di lavoro o per un pensiero su ciò che hai letto. Prometto che non ti risponderò con un romanzo, a meno che non sia tu a chiedermelo.',
       'copia.mail': 'Copia l’indirizzo', 'copiato': 'Copiato',
-      'privacy': 'Privacy', 'ds': 'Design system', 'diritti': 'Testi miei, salvo dove indicato.',
+      'privacy': 'Privacy', 'ds': 'Design system', 'licenza': '© 2026 Elisabetta Carollo. I testi creativi presenti su questo sito sono distribuiti con licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it" target="_blank" rel="noopener license">Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0)</a>. Puoi condividerli citando l’autrice e inserendo il link alla pagina originale.',
+      'licenza.opera': 'Se questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali.',
       '404.titolo': 'Questa pagina è rimasta nella penna.', '404.testo': 'Forse l’indirizzo ha un refuso, o la pagina è stata tagliata in revisione. Intanto, se hai il blocco dello scrittore, prendi uno spunto.',
       '404.spunto': 'Dammi uno spunto', '404.casa': 'Torna alla home'
     },
@@ -136,7 +137,8 @@ window.SITO = {
       'jh.j': 'Jekyll', 'jh.h': 'Hyde', 'jh.si': 'Right.', 'jh.no': 'No: that one was {c}’s.', 'jh.fine': '{p} out of {n}. You know them both well.', 'jh.punti': 'Score', 'jh.daccapo': 'Play again',
       'contatti.titolo': 'Reply to this letter', 'contatti.testo': 'For a project, or for a thought on what you have read. I promise I won’t reply with a novel, unless you ask me to.',
       'copia.mail': 'Copy the address', 'copiato': 'Copied',
-      'privacy': 'Privacy', 'ds': 'Design system', 'diritti': 'Words are mine unless stated otherwise.',
+      'privacy': 'Privacy', 'ds': 'Design system', 'licenza': '© 2026 Elisabetta Carollo. The creative writing on this site is released under the <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en" target="_blank" rel="noopener license">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0)</a>. You may share it by crediting the author and linking to the original page.',
+      'licenza.opera': 'If this piece moved you and you want to share it, go ahead: credit Elisabetta Carollo and link to this page. It may not be changed or used for commercial purposes.',
       '404.titolo': 'This page never left the pen.', '404.testo': 'Maybe the address has a typo, or the page was cut in the edit. Meanwhile, if you have writer’s block, grab a prompt.',
       '404.spunto': 'Give me a prompt', '404.casa': 'Back to the homepage'
     }

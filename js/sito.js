@@ -371,7 +371,7 @@ D.addEventListener('click', e => {
 function apri(id) {
   const x = S.scrittoio.find(z => z.id === id), dl = $('#lettore'); if (!x || !dl) return;
   $('.dentro', dl).innerHTML = `<span class="etichetta">${esc(tr(S.tipi[x.tipo].uno))}</span><h3>${esc(tr(x.titolo))}</h3>
-    <div class="testo">${esc(tr(x.testo))}</div>${x.perche ? `<p class="perche"><b>${esc(t('brief'))}.</b> ${esc(tr(x.perche))}</p>` : ''}`;
+    <div class="testo">${esc(tr(x.testo))}</div>${x.perche ? `<p class="perche"><b>${esc(t('brief'))}.</b> ${esc(tr(x.perche))}</p>` : ''}<p class="licenza-opera">${esc(t('licenza.opera'))}</p>`;
   $('.chiudi', dl).textContent = t('chiudi');
   dl.showModal(); dl.scrollTop = 0;
 }
