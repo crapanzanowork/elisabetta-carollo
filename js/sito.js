@@ -212,8 +212,10 @@ if (goccia) {
   if (N > 0) {
     const g = cv.getContext('2d'), cartella = verticale ? V.cartellaVerticale : V.cartella, img = [];
     const carica = i => { if (!img[i]) { img[i] = new Image(); img[i].src = cartella + String(i + 1).padStart(4, '0') + '.jpg'; img[i].onload = () => disegna() } return img[i] };
-    for (let i = 0; i < N; i += 6) carica(i); // prima un fotogramma ogni sei, poi tutti
-    setTimeout(() => { for (let i = 0; i < N; i++) carica(i) }, 600);
+    // ~15 MB: si scaricano solo quando la scena è a uno schermo e mezzo di distanza; prima un fotogramma ogni sei, poi tutti
+    const oss = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; oss.disconnect();
+      for (let i = 0; i < N; i += 6) carica(i); setTimeout(() => { for (let i = 0; i < N; i++) carica(i) }, 600) }, { rootMargin: '150% 0px' });
+    oss.observe(goccia);
     disegna = () => {
       cv.width = cv.clientWidth * Math.min(devicePixelRatio, 2); cv.height = cv.clientHeight * Math.min(devicePixelRatio, 2);
       let i = Math.round(p * (N - 1)); while (i > 0 && !(img[i] && img[i].complete && img[i].naturalWidth)) i--;
