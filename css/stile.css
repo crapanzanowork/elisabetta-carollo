@@ -123,7 +123,7 @@ button,input{font:inherit;color:inherit}
 .foglio{position:relative;padding:clamp(28px,5vw,80px) clamp(22px,6vw,96px) clamp(40px,5vw,72px) clamp(44px,9vw,150px);
   background:linear-gradient(90deg,transparent calc(clamp(30px,6.5vw,110px) - 1px),color-mix(in srgb,var(--inchiostro) 45%,transparent) 0 calc(clamp(30px,6.5vw,110px) + 1px),transparent 0),var(--carta);
   font-size:var(--t-xxl);border:1px solid var(--linea);border-radius:var(--r);box-shadow:var(--ombra);transform:rotate(-.6deg)}
-.foglio h1{background:repeating-linear-gradient(transparent 0 calc(1.2em - 2px),color-mix(in srgb,var(--inchiostro) 16%,transparent) 0 1.2em);font-size:1em;font-weight:540;line-height:1.2;min-height:2.4em;font-variation-settings:"SOFT" 60,"WONK" 1,"opsz" 144}
+.foglio h1{white-space:pre-line;background:repeating-linear-gradient(transparent 0 calc(1.2em - 2px),color-mix(in srgb,var(--inchiostro) 16%,transparent) 0 1.2em);font-size:.72em;font-weight:540;line-height:1.2;min-height:2.4em;font-variation-settings:"SOFT" 60,"WONK" 1,"opsz" 144}
 .foglio h1 .punto{color:var(--inchiostro)}
 .foglio .caret{position:relative;animation:cursore 1s steps(1) infinite}.foglio .caret::after{content:"";position:absolute;left:.03em;bottom:-.12em;width:.06em;height:.9em;background:var(--inchiostro)}
 .foglio .ombra{visibility:hidden}
@@ -186,6 +186,16 @@ button,input{font:inherit;color:inherit}
 .lavoro .dove{font-size:var(--t-s);color:var(--inchiostro);font-weight:600}
 .lavoro p{margin:0;color:var(--grigio);font-size:16px}
 .lavoro .nota{font-size:21px;margin-top:auto;padding-top:8px}
+.confronti{display:grid;gap:clamp(16px,2vw,24px);margin-top:var(--s6)}
+.confronto{padding:var(--s5);display:grid;gap:var(--s4)}
+.confronto h3{font-size:24px}
+.confronto .colonne{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5)}
+.confronto .colonne>div{display:grid;gap:8px;align-content:start}
+.confronto .prima .etichetta{color:var(--grigio)}
+.confronto .colonne p{margin:0;font-family:var(--serif);font-size:19px;line-height:1.55}
+.confronto .manca{color:var(--grigio);font-family:var(--sans)!important;font-size:var(--t-s)!important}
+.confronto .ragione{margin:0;font-size:16px;color:var(--grigio);border-left:3px solid var(--inchiostro);padding-left:16px}
+@media (max-width:700px){.confronto .colonne{grid-template-columns:1fr}}
 .lavoro ul{margin:0;padding-left:18px;font-size:15px}
 .servizi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));border-top:1px solid var(--linea);margin-top:var(--s9)}
 .servizio{padding:var(--s5) var(--s5) var(--s5) 0;border-bottom:1px solid var(--linea)}
@@ -286,6 +296,11 @@ dialog.lettore::backdrop{background:rgba(14,9,8,.7);backdrop-filter:blur(4px)}
 .piede-sito nav{display:flex;flex-wrap:wrap;gap:var(--s5)}
 .piede-sito .licenza{flex-basis:100%;max-width:75ch;margin:0;line-height:1.55}.piede-sito .licenza a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .lettore .licenza-opera{margin:0;font-size:var(--t-s);color:#A8968A;line-height:1.5}
+.lettore .chip{color:#EDE3D6;border-color:rgba(237,227,214,.22)}.lettore .chip[aria-pressed=true]{background:#D1A852;border-color:#D1A852;color:#140D0C}
+.lettore .testo.epoca{background:radial-gradient(ellipse at 50% 40%,#2A201A 55%,#1A120E);color:#EBDDC6;padding:clamp(20px,3vw,32px);border-radius:4px;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 30}
+.lettore .dietro{display:grid;gap:var(--s3);margin-top:var(--s3);padding-top:var(--s5);border-top:1px solid rgba(237,227,214,.14)}
+.lettore .dietro h4{margin:0;font-family:var(--serif);font-size:26px;font-weight:460;font-style:italic;color:#D1A852}
+.lettore .dietro .testo{font-size:clamp(17px,.5vw + 14px,20px);color:#CFC1B3}
 
 /* ───────── Penna (cursore) ───────── */
 .ha-penna,.ha-penna *{cursor:none}
@@ -333,5 +348,5 @@ dialog.lettore::backdrop{background:rgba(14,9,8,.7);backdrop-filter:blur(4px)}
 .coppia .btn:disabled{opacity:.25}
 @media (min-width:2400px){
   .foglio-m{font-size:30px;min-height:240px}.macchina input{min-height:60px;font-size:20px}.frase-jh{font-size:38px}
-  .lavoro h3,.servizio h3{font-size:32px}.tappe b{font-size:30px}.romanzo p{font-size:24px}.lettore .testo{font-size:28px}
+  .lavoro h3,.servizio h3,.confronto h3{font-size:32px}.confronto .colonne p{font-size:24px}.confronto .ragione{font-size:19px}.tappe b{font-size:30px}.romanzo p{font-size:24px}.lettore .testo{font-size:28px}.lettore .dietro .testo{font-size:23px}.lettore .dietro h4{font-size:34px}
 }

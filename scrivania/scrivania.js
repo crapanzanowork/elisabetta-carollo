@@ -77,9 +77,15 @@ function foglio(id) {
   const x = testi.find(y => y.id === id);
   aperto = x ? id : null; sporco = false;
   $('#tipo').value = x?.tipo || 'poesia'; $('#titolo').value = x?.titolo.it || ''; $('#testo').value = x?.testo.it || '';
-  $('#perche').value = x?.perche?.it || ''; $('#pubblicato').checked = x ? x.pubblicato !== false : true;
-  $('#elimina').hidden = !x; etichetta(); di('#avviso-foglio', ''); mostra('foglio');
+  $('#perche').value = x?.perche?.it || ''; $('#epoca').value = x?.epoca?.it || ''; $('#pubblicato').checked = x ? x.pubblicato !== false : true;
+  $('#elimina').hidden = !x; etichetta(); perTipo(); di('#avviso-foglio', ''); mostra('foglio');
 }
+// i campi cambiano con il tipo: sotto le poesie la nota è «Dietro i versi», solo i pensieri hanno la versione d'epoca
+const perTipo = () => { const t = $('#tipo').value, poesia = t === 'poesia';
+  $('#nome-perche').textContent = poesia ? 'Dietro i versi' : 'Da dove nasce';
+  $('#spiega-perche').textContent = poesia ? 'Facoltativo: cosa racconta la poesia, da dove arriva. Sul sito ha un suo spazio sotto i versi.' : 'Facoltativo: compare in fondo al testo, come una nota.';
+  $('#perche').rows = poesia ? 8 : 3; $('#campo-epoca').hidden = t !== 'pensiero' };
+$('#tipo').addEventListener('change', perTipo);
 const etichetta = () => { $('#salva').textContent = $('#pubblicato').checked ? 'Salva e pubblica' : 'Salva come bozza' };
 // l'inglese di un campo resta solo se l'italiano non è cambiato
 const campo = (v, prima) => prima && prima.it === v && prima.en ? { it: v, en: prima.en } : { it: v };
@@ -111,9 +117,10 @@ addEventListener('beforeunload', e => { if (sporco) e.preventDefault() });
 
 $('#modulo').onsubmit = async e => {
   e.preventDefault();
-  const vecchio = testi.find(x => x.id === aperto), titolo = $('#titolo').value.trim(), testo = $('#testo').value.replace(/\s+$/, ''), perche = $('#perche').value.trim();
+  const vecchio = testi.find(x => x.id === aperto), titolo = $('#titolo').value.trim(), testo = $('#testo').value.replace(/\s+$/, ''), perche = $('#perche').value.trim(), epoca = $('#tipo').value === 'pensiero' ? $('#epoca').value.replace(/\s+$/, '') : '';
   const x = { ...(vecchio || {}), id: vecchio?.id || nuovoId(titolo), tipo: $('#tipo').value, titolo: campo(titolo, vecchio?.titolo), testo: campo(testo, vecchio?.testo), pubblicato: $('#pubblicato').checked };
   if (perche) x.perche = campo(perche, vecchio?.perche); else delete x.perche;
+  if (epoca) x.epoca = campo(epoca, vecchio?.epoca); else delete x.epoca;
   if (vecchio && (vecchio.titolo.it !== titolo || vecchio.testo.it !== testo)) delete x.esempio;
   $('#salva').disabled = true; di('#avviso-foglio', 'Salvo…');
   try {

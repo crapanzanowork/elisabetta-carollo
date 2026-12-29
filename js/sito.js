@@ -303,6 +303,11 @@ disegnatori.push(() => {
     <span class="dove">${esc(tr(l.dove))}</span><h3>${esc(tr(l.titolo))}</h3><p>${esc(tr(l.cosa))}</p>
     ${l.link?.length ? `<ul>${l.link.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titolo)}</a></li>`).join('')}</ul>` : ''}
     ${l.riservato ? `<span class="nota">${esc(t('riservato'))}</span>` : l.nota ? `<span class="nota">${esc(tr(l.nota))}</span>` : ''}</article>`).join('');
+  const pd = $('#confronti'), P = S.primaDopo, riga = s => esc(s).replace(/\n/g, '<br>');
+  if (pd) { $('#pd-link').href = P.link; pd.innerHTML = P.coppie.map(c => `<article class="confronto scheda entra"><h3>${esc(c.titolo)}</h3>
+    <div class="colonne"><div class="prima"><span class="etichetta">${esc(t('pd.prima'))}</span>${c.prima ? `<p>${riga(c.prima)}</p>` : `<p class="manca">${esc(t('pd.manca.prima'))}</p>`}</div>
+    <div class="dopo"><span class="etichetta">${esc(t('pd.dopo'))}</span><p>${riga(c.dopo)}</p></div></div>
+    <p class="ragione"><b>${esc(t('pd.perche'))}.</b> ${c.perche ? esc(c.perche) : `<span class="manca">${esc(t('pd.manca.perche'))}</span>`}</p></article>`).join('') }
   const sv = $('#servizi'); if (sv) sv.innerHTML = S.servizi.map(s => `<div class="servizio entra"><h3>${esc(tr(s.titolo))}</h3><p>${esc(tr(s.testo))}</p></div>`).join('');
   const pc = $('#tappe'); if (pc) pc.innerHTML = S.percorso.map(s => `<li class="entra"><b>${esc(tr(s.anno))}</b><div>${esc(tr(s.titolo))}<span>${esc(tr(s.dove))}</span></div></li>`).join('');
   osserva();
@@ -390,13 +395,22 @@ if ($('#pezzi')) fetch('dati/scrittoio.json', { cache: 'no-cache' }).then(r => r
 D.addEventListener('click', e => {
   const f = e.target.closest('[data-f]'); if (f) { filtro = f.dataset.f || null; scrittoio(); $$('.pezzo').forEach(el => el.classList.add('vista')) }
   const a = e.target.closest('[data-apri]'); if (a) { e.preventDefault(); apri(a.dataset.apri) }
+  const v = e.target.closest('[data-versione-p]'); if (v && v.dataset.versioneP !== versioneP) { versioneP = v.dataset.versioneP; mem.set('lettera', versioneP); apri($('#lettore').dataset.id, true) }
 });
-function apri(id) {
+// un pensiero può avere anche la versione d'epoca (campo epoca): si sceglie come per la lettera "Chi sono"
+let versioneP = versione;
+function apri(id, cambio) {
   const x = S.scrittoio.find(z => z.id === id), dl = $('#lettore'); if (!x || !dl) return;
-  $('.dentro', dl).innerHTML = `<span class="etichetta">${esc(tr(S.tipi[x.tipo].uno))}</span><h3>${esc(tr(x.titolo))}</h3>
-    <div class="testo">${esc(tr(x.testo))}</div>${x.perche ? `<p class="perche"><b>${esc(t('brief'))}.</b> ${esc(tr(x.perche))}</p>` : ''}<p class="licenza-opera">${esc(t('licenza.opera'))}</p>`;
+  const ep = x.epoca ? tr(x.epoca) : '', inEpoca = ep && versioneP === 'epoca';
+  const scelta = ep ? `<div class="versioni" role="group">${['oggi', 'epoca'].map(k => `<button class="chip" data-versione-p="${k}" aria-pressed="${(k === 'epoca') === !!inEpoca}">${esc(t('lettera.' + k))}</button>`).join('')}</div>` : '';
+  // sotto le poesie la nota diventa «Dietro i versi», un pezzo a sé; negli altri testi resta «Da dove nasce»
+  const nota = !x.perche ? '' : x.tipo === 'poesia' ? `<section class="dietro"><h4>${esc(t('dietro'))}</h4><div class="testo">${esc(tr(x.perche))}</div></section>`
+    : `<p class="perche"><b>${esc(t('brief'))}.</b> ${esc(tr(x.perche))}</p>`;
+  dl.dataset.id = id;
+  $('.dentro', dl).innerHTML = `<span class="etichetta">${esc(tr(S.tipi[x.tipo].uno))}</span><h3>${esc(tr(x.titolo))}</h3>${scelta}
+    <div class="testo${inEpoca ? ' epoca' : ''}">${esc(inEpoca ? ep : tr(x.testo))}</div>${nota}<p class="licenza-opera">${esc(t('licenza.opera'))}</p>`;
   $('.chiudi', dl).textContent = t('chiudi');
-  dl.showModal(); dl.scrollTop = 0;
+  if (!cambio) { dl.showModal(); dl.scrollTop = 0 }
 }
 $('#lettore')?.addEventListener('click', e => { if (e.target.id === 'lettore' || e.target.closest('.chiudi')) $('#lettore').close() });
 

@@ -15,8 +15,8 @@ window.SITO = {
   video: { fotogrammi: 130, cartella: 'media/fotogrammi/', fotogrammiVerticali: 130, cartellaVerticale: 'media/fotogrammi-verticali/' },
 
   hero: {
-    it: { bozza: 'Scrivo parole belle', via: 'belle', nota: 'belle per chi?', finale: 'Scrivo parole che arrivano addosso' },
-    en: { bozza: 'I write pretty words', via: 'pretty', nota: 'pretty to whom?', finale: 'I write words that hit home' }
+    it: { bozza: 'La mia scrittura ha una natura', via: 'una natura', nota: 'anzi, due', finale: 'La mia scrittura ha due nature.\nUna persuade, l’altra travolge' },
+    en: { bozza: 'My writing has one nature', via: 'one nature', nota: 'make that two', finale: 'My writing has two natures.\nOne persuades, the other sweeps you away' }
   },
 
   /* La lettera "Chi sono" in due versioni: oggi e d'epoca (1886, l'anno di Jekyll e Hyde) */
@@ -68,9 +68,9 @@ window.SITO = {
       'nav.lavoro': 'Il lavoro', 'nav.scrittura': 'La scrittura', 'nav.chi': 'Chi sono', 'nav.contatti': 'Contatti',
       'menu': 'Menu', 'tema.notte': 'Spegni la luce', 'tema.giorno': 'Accendi la luce', 'lingua': 'Read in English', 'salta': 'Vai al contenuto',
       'hero.ruolo': 'Copywriter e scrittura creativa · Taranto',
-      'hero.sotto': 'Di giorno scrivo per il digitale: copy, articoli, magazine. Di notte poesie, racconti e pensieri senza filtri. Qui ci sono tutte e due.',
+      'hero.sotto': 'Per brand, agenzie e professionisti scrivo copy, articoli e contenuti per il digitale. Per chi legge, poesie, racconti e missive. In entrambi i casi cerco parole efficaci in superficie e vere in profondità.',
       'porta.j': 'Dottoressa Jekyll', 'porta.j.sotto': 'Il lavoro: copy, articoli, magazine',
-      'porta.h': 'Mrs. Hyde', 'porta.h.sotto': 'La scrittura: poesie, racconti, pensieri',
+      'porta.h': 'Mrs. Hyde', 'porta.h.sotto': 'La scrittura: poesie, racconti, missive',
       'esempio': 'Testi d’esempio: verranno sostituiti con quelli di Elisabetta.',  'esempio.breve': 'esempio',
       'lettera.titolo': 'Chi sono, per lettera', 'lettera.oggi': 'Scritta oggi', 'lettera.epoca': 'Scritta nel 1886',
       'lettera.nota': 'Il 1886 è l’anno in cui Stevenson pubblicò Jekyll e Hyde.',
@@ -80,6 +80,9 @@ window.SITO = {
       'rivista.prima': 'Pagina precedente', 'rivista.dopo': 'Pagina successiva', 'rivista.link': 'Vai al magazine',
       'rivista.attesa': 'Il numero completo si sfoglia sul sito di Finlogic.',
       'lavori.titolo': 'Dove ho scritto', 'riservato': 'Riservato', 'leggi': 'Leggi l’articolo',
+      'pd.titolo': 'Prima e dopo', 'pd.testo': 'Le frasi per l’albero di Natale di crapanzano.work. A sinistra il testo che mi è arrivato, a destra quello uscito dalla mia revisione.',
+      'pd.prima': 'Prima', 'pd.dopo': 'Dopo', 'pd.perche': 'Perché l’ho cambiato', 'pd.link': 'Vedi l’albero sul sito',
+      'pd.manca.prima': 'Qui va il testo di partenza, dal PDF di Mattia.', 'pd.manca.perche': 'Qui Elisabetta racconta il ragionamento dietro le modifiche.',
       'servizi.titolo': 'Cosa posso scrivere per te', 'servizi.testo': 'Testi per il digitale, scritti da chi ha studiato le persone prima delle parole.',
       'percorso.titolo': 'Il percorso',
       'toni.titolo': 'Una notizia, sei voci', 'toni.testo': 'Il messaggio è sempre lo stesso: il negozio chiude per ferie. Sposta il cursore e senti come cambia chi parla.', 'toni.cursore': 'Tono di voce',
@@ -87,11 +90,11 @@ window.SITO = {
       'forbici.no': 'Quello serve: senza, la frase non dice più niente.', 'forbici.ok': 'Tagliato.',
       'forbici.fine': 'Da {a} a {b} parole. Stesso significato.', 'forbici.avanti': 'Frase successiva', 'forbici.daccapo': 'Ricomincia',
       'forbici.tutte': 'Tutte e tre. La dottoressa Jekyll approva.',
-      'goccia.1': 'Di giorno, la dottoressa Jekyll lavora.', 'goccia.2': 'Poi basta una goccia.', 'goccia.3': 'Ed esce Mrs. Hyde.',
-      'hyde.titolo': 'Lo scrittoio', 'hyde.testo': 'Il lato libero, senza righello né cronometro. Poesie, racconti e pensieri affidati alla pagina.',
+      'goccia.1': 'Di giorno scrivo per gli altri.', 'goccia.2': 'All’imbrunire reclamo la mia penna.', 'goccia.3': 'Ed esce Mrs. Hyde.',
+      'hyde.titolo': 'Lo scrittoio', 'hyde.testo': 'Il lato libero. Un territorio franco, privo di squadra e di clessidra. Poesie, racconti e missive.',
       'romanzo.etichetta': 'Sullo scrittoio', 'romanzo.titolo': 'Il racconto che vuole diventare romanzo',
       'romanzo.testo': 'Premiato in diversi concorsi, ora chiede più pagine. Ci sto lavorando.',
-      'tutti': 'Tutti', 'minuti': 'min', 'parole': 'parole', 'brief': 'Da dove nasce', 'chiudi': 'Chiudi',
+      'tutti': 'Tutti', 'minuti': 'min', 'parole': 'parole', 'brief': 'Da dove nasce', 'dietro': 'Dietro i versi', 'chiudi': 'Chiudi',
       'macchina.titolo': 'La macchina da scrivere', 'macchina.regola': 'Dammi una parola. La macchina scrive il resto.',
       'macchina.campo': 'Una parola', 'macchina.scrivi': 'Scrivi', 'macchina.vuota': 'Serve almeno una parola.', 'macchina.esempio': 'una parola, per esempio: pioggia',
       'jh.titolo': 'Jekyll o Hyde?', 'jh.regola': 'Leggi la frase e indovina chi l’ha scritta: il lato che lavora o quello che sogna.',
@@ -107,9 +110,9 @@ window.SITO = {
       'nav.lavoro': 'Work', 'nav.scrittura': 'Writing', 'nav.chi': 'About', 'nav.contatti': 'Contact',
       'menu': 'Menu', 'tema.notte': 'Lights off', 'tema.giorno': 'Lights on', 'lingua': 'Leggi in italiano', 'salta': 'Skip to content',
       'hero.ruolo': 'Copywriter and creative writer · Taranto, Italy',
-      'hero.sotto': 'By day I write for digital: copy, articles, magazines. By night, poems, stories and unfiltered thoughts. Both live here.',
+      'hero.sotto': 'For brands, agencies and professionals I write copy, articles and digital content. For readers, poems, stories and letters. Either way I look for words that work on the surface and ring true underneath.',
       'porta.j': 'Doctor Jekyll', 'porta.j.sotto': 'Work: copy, articles, magazines',
-      'porta.h': 'Mrs Hyde', 'porta.h.sotto': 'Writing: poems, stories, thoughts',
+      'porta.h': 'Mrs Hyde', 'porta.h.sotto': 'Writing: poems, stories, letters',
       'esempio': 'Sample texts, to be replaced with Elisabetta’s own.', 'esempio.breve': 'sample',
       'lettera.titolo': 'About me, by letter', 'lettera.oggi': 'Written today', 'lettera.epoca': 'Written in 1886',
       'lettera.nota': '1886 is the year Stevenson published Jekyll and Hyde.',
@@ -119,6 +122,9 @@ window.SITO = {
       'rivista.prima': 'Previous page', 'rivista.dopo': 'Next page', 'rivista.link': 'Open the magazine',
       'rivista.attesa': 'The full issue is on Finlogic’s website.',
       'lavori.titolo': 'Where I have written', 'riservato': 'Confidential', 'leggi': 'Read the article',
+      'pd.titolo': 'Before and after', 'pd.testo': 'The lines for the crapanzano.work Christmas tree, in Italian. On the left the text I was given, on the right what came out of my edit.',
+      'pd.prima': 'Before', 'pd.dopo': 'After', 'pd.perche': 'Why I changed it', 'pd.link': 'See the tree',
+      'pd.manca.prima': 'The original text from Mattia’s PDF goes here.', 'pd.manca.perche': 'Here Elisabetta explains the thinking behind the edits.',
       'servizi.titolo': 'What I can write for you', 'servizi.testo': 'Words for digital, written by someone who studied people before words.',
       'percorso.titolo': 'Background',
       'toni.titolo': 'One message, six voices', 'toni.testo': 'The news never changes: the shop is closing for the holidays. Move the slider and hear who’s talking.', 'toni.cursore': 'Tone of voice',
@@ -126,11 +132,11 @@ window.SITO = {
       'forbici.no': 'That one matters: without it, the sentence says nothing.', 'forbici.ok': 'Cut.',
       'forbici.fine': 'From {a} to {b} words. Same meaning.', 'forbici.avanti': 'Next sentence', 'forbici.daccapo': 'Start over',
       'forbici.tutte': 'All three. Doctor Jekyll approves.',
-      'goccia.1': 'By day, Doctor Jekyll works.', 'goccia.2': 'Then one drop is enough.', 'goccia.3': 'And out comes Mrs Hyde.',
-      'hyde.titolo': 'The writing desk', 'hyde.testo': 'The free side, with no ruler and no stopwatch. Poems, stories and thoughts entrusted to the page.',
+      'goccia.1': 'By day I write for others.', 'goccia.2': 'At dusk I take my pen back.', 'goccia.3': 'And out comes Mrs Hyde.',
+      'hyde.titolo': 'The writing desk', 'hyde.testo': 'The free side. Free territory, with no set square and no hourglass. Poems, stories and letters.',
       'romanzo.etichetta': 'On the desk', 'romanzo.titolo': 'The story that wants to be a novel',
       'romanzo.testo': 'Awarded in several competitions, it now asks for more pages. I’m working on it.',
-      'tutti': 'All', 'minuti': 'min', 'parole': 'words', 'brief': 'Where it comes from', 'chiudi': 'Close',
+      'tutti': 'All', 'minuti': 'min', 'parole': 'words', 'brief': 'Where it comes from', 'dietro': 'Behind the lines', 'chiudi': 'Close',
       'macchina.titolo': 'The typewriter', 'macchina.regola': 'Give me one word. The typewriter writes the rest.',
       'macchina.campo': 'One word', 'macchina.scrivi': 'Type', 'macchina.vuota': 'I need at least one word.', 'macchina.esempio': 'one word, for example: rain',
       'jh.titolo': 'Jekyll or Hyde?', 'jh.regola': 'Read the line and guess who wrote it: the side that works or the side that dreams.',
@@ -155,14 +161,25 @@ window.SITO = {
     { titolo: { it: 'Articoli firmati', en: 'Bylined articles' }, dove: { it: 'Agenzia di stampa giovanile, come volontaria', en: 'Youth press agency, as a volunteer' },
       cosa: { it: 'Articoli pubblicati online con il mio nome.', en: 'Articles published online under my name.' },
       link: [] /* es. { titolo: 'Titolo dell’articolo', url: 'https://…' } */ },
-    { titolo: { it: 'Un progetto in uscita', en: 'An upcoming project' }, dove: { it: 'Agenzia di Torino', en: 'Agency in Turin' },
-      cosa: { it: 'Testi per un prodotto che deve ancora uscire.', en: 'Copy for a product that hasn’t launched yet.' }, riservato: true },
+    { titolo: { it: 'Naming e claim per un liquore al caffè', en: 'Naming and claims for a coffee liqueur' }, dove: { it: 'Con Arc’s, agenzia di comunicazione di Torino', en: 'With Arc’s, communication agency, Turin' },
+      cosa: { it: 'Il nome del liquore, i nomi dei cocktail hero e i loro claim. È la mia parte di un progetto più ampio, fatto in squadra per un’azienda cliente.', en: 'The name of the liqueur, the names of its hero cocktails and their claims. My part of a larger team project for a client company.' },
+      nota: { it: 'Il progetto è ancora in cantiere: per ora il brand non si nomina.', en: 'The project is still in the works: the brand stays unnamed for now.' } },
     { titolo: { it: 'Social per un cliente', en: 'Social media for a client' }, dove: { it: 'Con un’agenzia di Taranto', en: 'With an agency in Taranto' },
       cosa: { it: '24 post e alcuni articoli per i canali di un cliente.', en: '24 posts and a few articles for a client’s channels.' },
       nota: { it: 'Il cliente ha chiuso il progetto prima della pubblicazione.', en: 'The client ended the project before publication.' } },
     { titolo: { it: 'Articoli di cinofilia', en: 'Articles about dogs' }, dove: { it: 'Realtà editoriali', en: 'Publishers' },
       cosa: { it: 'Racconti e approfondimenti sul mondo dei cani.', en: 'Stories and features about the world of dogs.' } }
   ],
+
+  /* Prima e dopo: un lavoro rivisto da Elisabetta. Campi vuoti = testo ancora da avere (prima: dal PDF di Mattia; perche: lo scrive lei) */
+  primaDopo: {
+    link: 'https://www.crapanzano.work/natale/',
+    coppie: [
+      { titolo: 'Odio le foto di gruppo', prima: '', dopo: 'Un Natale la riguardi e qualcuno non c’è più. Cerchi il suo sorriso in quella foto che proprio non volevi fare.\nÈ l’unica in cui ci siete ancora tutti.', perche: '' },
+      { titolo: 'Le foto di Natale non servono', prima: '', dopo: 'Fino al giorno in cui cerchi una voce che non puoi più chiamare e trovi un video mosso di sette secondi. E desideri solo continuare a riempire la stanza di quella voce, sette secondi alla volta.', perche: '' },
+      { titolo: 'Non rispondo al telefono', prima: '', dopo: 'Tranne quando chiama la nonna. Registra quel “hai mangiato?”, un giorno vorrai risentirlo.', perche: '' }
+    ]
+  },
 
   servizi: [
     { titolo: { it: 'Campagne di sensibilizzazione', en: 'Awareness campaigns' }, testo: { it: 'Parole che arrivano addosso, per cause che contano. È il lavoro che sento più mio.', en: 'Words that hit home, for causes that matter. The work I feel is most mine.' } },
@@ -176,7 +193,7 @@ window.SITO = {
   percorso: [
     { anno: { it: 'Laurea', en: 'Degree' }, titolo: { it: 'Scienze e Tecniche Psicologiche', en: 'Psychological Sciences and Techniques' }, dove: { it: 'Per capire le persone prima di scrivere per loro', en: 'To understand people before writing for them' } },
     { anno: { it: '2026', en: '2026' }, titolo: { it: 'Master in E-commerce Management e Strategie Digitali', en: 'Master’s in E-commerce Management and Digital Strategy' }, dove: { it: 'Bari: siti, sponsorizzate, social ed e-commerce', en: 'Bari: websites, paid ads, social media and e-commerce' } },
-    { anno: { it: 'Tirocinio', en: 'Internship' }, titolo: { it: 'La Content, agenzia di comunicazione', en: 'La Content, communication agency' }, dove: { it: 'Blog, podcast, magazine e social per i clienti', en: 'Blog, podcast, magazine and social media for clients' } },
+    { anno: { it: 'Esperienza', en: 'Experience' }, titolo: { it: 'La Content, agenzia di comunicazione', en: 'La Content, communication agency' }, dove: { it: 'Blog, podcast, magazine e social per i clienti', en: 'Blog, podcast, magazine and social media for clients' } },
     { anno: { it: 'In corso', en: 'Ongoing' }, titolo: { it: 'Formazione sull’intelligenza artificiale', en: 'Training in artificial intelligence' }, dove: { it: 'Agenti AI e contenuti creati con l’AI', en: 'AI agents and AI-made content' } },
     { anno: { it: 'Oggi', en: 'Today' }, titolo: { it: 'Libraia', en: 'Bookseller' }, dove: { it: 'Tra gli scaffali, ogni giorno', en: 'Among the shelves, every day' } }
   ],
