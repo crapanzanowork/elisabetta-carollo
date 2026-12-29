@@ -33,18 +33,14 @@
   {
     "id": "mare",
     "tipo": "poesia",
-    "esempio": true,
     "titolo": {
-      "it": "Lettera al mare",
-      "en": "Letter to the sea"
+      "it": "Valzer diabolico"
     },
     "testo": {
-      "it": "Ti scrivo perché tu conosci tutti gli indirizzi.\nPorta questa a chi è partito senza salutare,\ndigli che la finestra è ancora aperta\ne che il sale, sulle mani, non va più via.",
-      "en": "I write to you because you know every address.\nTake this to whoever left without saying goodbye,\ntell them the window is still open\nand the salt on my hands won’t wash away."
+      "it": "Pianse il suo dolore più grande.\nUn pensiero di labili parole,\nsfuggenti.\nOcchi spalancati su un buio perenne.\nBisbigli nella testa\nche prendono forma nel corpo\ne, all’ombra dell’anima,\nrasentano lo sterno e il cuore.\nOrmai flebili lamenti.\nMuti, alle orecchie di chi non vuol udire il loro sibilo.\nInvisibili, agli occhi di chi non coglie\nl’abbraccio costretto in un valzer diabolico.\nPiccola anima, continua a danzare,\nsorridendo nel tuo latente pianto.\nFra gli applausi di sordi e ciechi il tuo giro di valzer finirà.\nIl cieco tornerà a vedere,\nil sordo tornerà a sentire\nquando il loro dolore avrà un volto\ne in un riverente inchino chiederà loro,\n“vuoi ballare con me?”\n\nElisabetta Carollo\n\nSe questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
     },
     "perche": {
-      "it": "Esempio di nota: il contesto, l’Accademia, un premio, un ricordo.",
-      "en": "Sample note: the context, the Academy, an award, a memory."
+      "it": "A volte la depressione non si presenta con un pianto evidente. Resta nascosta dietro pensieri che sfuggono, bisbigli nella testa, un buio che sembra non finire mai. Poi quel dolore scende nel corpo, si stringe intorno allo sterno e al cuore, eppure fuori si continua a sorridere.\n\nÈ come essere costretti a ballare un valzer mentre si vorrebbe soltanto fermarsi. Gli altri vedono i passi, forse applaudono perfino, ma non sentono i lamenti e non capiscono quanto sia stretto quell’abbraccio. Chiamano cecità e sordità ciò che spesso è soltanto incapacità di riconoscere il dolore degli altri.\n\nForse capiranno soltanto quando anche il loro dolore avrà un volto e, in un riverente inchino, tenderà loro la mano chiedendogli: \n\n“Vuoi ballare con me?”"
     },
     "pubblicato": true
   },
