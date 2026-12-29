@@ -171,13 +171,13 @@ window.SITO = {
       cosa: { it: 'Racconti e approfondimenti sul mondo dei cani.', en: 'Stories and features about the world of dogs.' } }
   ],
 
-  /* Prima e dopo: un lavoro rivisto da Elisabetta. Campi vuoti = testo ancora da avere (prima: dal PDF di Mattia; perche: lo scrive lei) */
+  /* Prima e dopo: un lavoro rivisto da Elisabetta. prima = bozza di partenza del 20/12 (Post-IG-Natale-frasi su A001); perche vuoto = lo scrive lei */
   primaDopo: {
     link: 'https://www.crapanzano.work/natale/',
     coppie: [
-      { titolo: 'Odio le foto di gruppo', prima: '', dopo: 'Un Natale la riguardi e qualcuno non c’è più. Cerchi il suo sorriso in quella foto che proprio non volevi fare.\nÈ l’unica in cui ci siete ancora tutti.', perche: '' },
-      { titolo: 'Le foto di Natale non servono', prima: '', dopo: 'Fino al giorno in cui cerchi una voce che non puoi più chiamare e trovi un video mosso di sette secondi. E desideri solo continuare a riempire la stanza di quella voce, sette secondi alla volta.', perche: '' },
-      { titolo: 'Non rispondo al telefono', prima: '', dopo: 'Tranne quando chiama la nonna. Registra quel “hai mangiato?”, un giorno vorrai risentirlo.', perche: '' }
+      { titolo: 'Odio le foto di gruppo', prima: 'Poi un Natale qualcuno manca, e quella foto storta diventa l’unica in cui ci siete ancora tutti.', dopo: 'Un Natale la riguardi e qualcuno non c’è più. Cerchi il suo sorriso in quella foto che proprio non volevi fare.\nÈ l’unica in cui ci siete ancora tutti.', perche: '' },
+      { titolo: 'Le foto di Natale non servono', prima: 'Fino al giorno in cui cerchi la voce di qualcuno e trovi solo un video storto di sette secondi. Lo guardi cento volte.', dopo: 'Fino al giorno in cui cerchi una voce che non puoi più chiamare e trovi un video mosso di sette secondi. E desideri solo continuare a riempire la stanza di quella voce, sette secondi alla volta.', perche: '' },
+      { titolo: 'Non rispondo al telefono', prima: 'Tranne quando chiama la nonna. Un giorno vorrai avere salvato la sua voce.', dopo: 'Tranne quando chiama la nonna. Registra quel “hai mangiato?”, un giorno vorrai risentirlo.', perche: '' }
     ]
   },
 
