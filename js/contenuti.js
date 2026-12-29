@@ -80,7 +80,7 @@ window.SITO = {
       'rivista.prima': 'Pagina precedente', 'rivista.dopo': 'Pagina successiva', 'rivista.link': 'Vai al magazine',
       'rivista.attesa': 'Il numero completo si sfoglia sul sito di Finlogic.',
       'lavori.titolo': 'Dove ho scritto', 'riservato': 'Riservato', 'leggi': 'Leggi l’articolo',
-      'pd.titolo': 'Prima e dopo', 'pd.testo': 'Le frasi per l’albero di Natale di crapanzano.work. A sinistra il testo che mi è arrivato, a destra quello uscito dalla mia revisione.',
+      'pd.titolo': 'Prima e dopo', 'pd.testo': 'Le frasi per l’albero di Natale di crapanzano.work. Il cliente aveva provato più volte a scriverle con l’intelligenza artificiale: le frasi c’erano, ma non arrivavano alle persone come voleva e non facevano entrare chi lo segue nella scena. In mezzo è partita anche una campagna sponsorizzata su Meta, e lì una scrittura capace di creare un’immagine valeva ancora di più. A sinistra la bozza di partenza, a destra la mia versione.',
       'pd.prima': 'Prima', 'pd.dopo': 'Dopo', 'pd.perche': 'Perché l’ho cambiato', 'pd.link': 'Vedi l’albero sul sito',
       'pd.manca.prima': 'Qui va il testo di partenza, dal PDF di Mattia.', 'pd.manca.perche': 'Qui Elisabetta racconta il ragionamento dietro le modifiche.',
       'servizi.titolo': 'Cosa posso scrivere per te', 'servizi.testo': 'Testi per il digitale, scritti da chi ha studiato le persone prima delle parole.',
@@ -122,7 +122,7 @@ window.SITO = {
       'rivista.prima': 'Previous page', 'rivista.dopo': 'Next page', 'rivista.link': 'Open the magazine',
       'rivista.attesa': 'The full issue is on Finlogic’s website.',
       'lavori.titolo': 'Where I have written', 'riservato': 'Confidential', 'leggi': 'Read the article',
-      'pd.titolo': 'Before and after', 'pd.testo': 'The lines for the crapanzano.work Christmas tree, in Italian. On the left the text I was given, on the right what came out of my edit.',
+      'pd.titolo': 'Before and after', 'pd.testo': 'The lines for the crapanzano.work Christmas tree, in Italian. The client had tried several times to write them with artificial intelligence: the lines were there, but they didn’t reach people the way he wanted, or pull his followers into the scene. A sponsored campaign on Meta was running at the same time, which made writing that builds a picture worth even more. On the left the starting draft, on the right my version.',
       'pd.prima': 'Before', 'pd.dopo': 'After', 'pd.perche': 'Why I changed it', 'pd.link': 'See the tree',
       'pd.manca.prima': 'The original text from Mattia’s PDF goes here.', 'pd.manca.perche': 'Here Elisabetta explains the thinking behind the edits.',
       'servizi.titolo': 'What I can write for you', 'servizi.testo': 'Words for digital, written by someone who studied people before words.',
@@ -171,13 +171,13 @@ window.SITO = {
       cosa: { it: 'Racconti e approfondimenti sul mondo dei cani.', en: 'Stories and features about the world of dogs.' } }
   ],
 
-  /* Prima e dopo: un lavoro rivisto da Elisabetta. prima = bozza di partenza del 20/12 (Post-IG-Natale-frasi su A001); perche vuoto = lo scrive lei */
+  /* Prima e dopo: un lavoro rivisto da Elisabetta. prima = bozza di partenza del 20/12 (Post-IG-Natale-frasi su A001); perche = scritti da Claude su indicazione di Mattia (29/12), Elisabetta può riscriverli */
   primaDopo: {
     link: 'https://www.crapanzano.work/natale/',
     coppie: [
-      { titolo: 'Odio le foto di gruppo', prima: 'Poi un Natale qualcuno manca, e quella foto storta diventa l’unica in cui ci siete ancora tutti.', dopo: 'Un Natale la riguardi e qualcuno non c’è più. Cerchi il suo sorriso in quella foto che proprio non volevi fare.\nÈ l’unica in cui ci siete ancora tutti.', perche: '' },
-      { titolo: 'Le foto di Natale non servono', prima: 'Fino al giorno in cui cerchi la voce di qualcuno e trovi solo un video storto di sette secondi. Lo guardi cento volte.', dopo: 'Fino al giorno in cui cerchi una voce che non puoi più chiamare e trovi un video mosso di sette secondi. E desideri solo continuare a riempire la stanza di quella voce, sette secondi alla volta.', perche: '' },
-      { titolo: 'Non rispondo al telefono', prima: 'Tranne quando chiama la nonna. Un giorno vorrai avere salvato la sua voce.', dopo: 'Tranne quando chiama la nonna. Registra quel “hai mangiato?”, un giorno vorrai risentirlo.', perche: '' }
+      { titolo: 'Odio le foto di gruppo', prima: 'Poi un Natale qualcuno manca, e quella foto storta diventa l’unica in cui ci siete ancora tutti.', dopo: 'Un Natale la riguardi e qualcuno non c’è più. Cerchi il suo sorriso in quella foto che proprio non volevi fare.\nÈ l’unica in cui ci siete ancora tutti.', perche: 'Ho messo chi legge dentro il gesto: riguardare la foto, cercare un sorriso. L’ultima frase l’ho staccata, così arriva da sola.' },
+      { titolo: 'Le foto di Natale non servono', prima: 'Fino al giorno in cui cerchi la voce di qualcuno e trovi solo un video storto di sette secondi. Lo guardi cento volte.', dopo: 'Fino al giorno in cui cerchi una voce che non puoi più chiamare e trovi un video mosso di sette secondi. E desideri solo continuare a riempire la stanza di quella voce, sette secondi alla volta.', perche: 'Guardare un video cento volte racconta un gesto. Io volevo far sentire quella voce che riempie la stanza, e ho ripreso i sette secondi in chiusura, come un ritmo.' },
+      { titolo: 'Non rispondo al telefono', prima: 'Tranne quando chiama la nonna. Un giorno vorrai avere salvato la sua voce.', dopo: 'Tranne quando chiama la nonna. Registra quel “hai mangiato?”, un giorno vorrai risentirlo.', perche: 'Al posto di «la sua voce» c’è una domanda che fanno tutte le nonne. È più concreta, e ognuno ci sente la propria.' }
     ]
   },
 
