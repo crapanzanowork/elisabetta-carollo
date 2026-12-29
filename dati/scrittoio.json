@@ -46,19 +46,15 @@
   },
   {
     "id": "ultima-corsa",
-    "tipo": "racconto",
-    "esempio": true,
+    "tipo": "poesia",
     "titolo": {
-      "it": "Ultima corsa",
-      "en": "Last ride"
+      "it": "Tra cielo e terra"
     },
     "testo": {
-      "it": "Il tram delle 23:40 passa sempre vuoto.\nStasera c’è una signora con un mazzo di girasoli, e il conducente rallenta a ogni fermata, come se qualcuno dovesse ancora salire.\nScendiamo insieme al capolinea. Lei mi lascia un fiore.\n«Per la prossima volta che passa vuoto», dice.",
-      "en": "The 11:40 pm tram always runs empty.\nTonight there’s a woman with a bunch of sunflowers, and the driver slows at every stop, as if someone were still about to get on.\nWe get off together at the last stop. She hands me a flower.\n“For the next time it runs empty,” she says."
+      "it": "Immersi nell’eterea bellezza\ndi cieli stellati\nmormoriamo desideri\ne dimesse preghiere,\nin cerca di pace\nall’ombra di ancestrali paure.\nAltaleniamo tra il paradiso e l’inferno,\ntra il buio e la luce,\ntra la tempesta e la quiete.\nSagome di carne e sangue\nlegate ad un destino mortale\ne costrette nel limbo\nad una giostra infinita.\n\nElisabetta Carollo\n\nSe questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
     },
     "perche": {
-      "it": "Esempio di nota per un racconto breve.",
-      "en": "Sample note for a short story."
+      "it": "Ci sono notti in cui guardiamo il cielo e ci sentiamo piccolissimi. Le stelle sono lontane, bellissime, e noi restiamo qui a mormorare desideri e preghiere quasi in punta di piedi, come se chiedere un po’ di pace fosse già troppo. Intanto le paure più antiche non ci lasciano. Non sappiamo bene da dove vengano, ma ce le portiamo addosso.\n\nForse è questo il nostro posto, tra cielo e terra. Troppo carne e sangue per appartenere davvero al cielo, troppo inquieti per accontentarci della terra. Così oscilliamo tra paradiso e inferno, luce e buio, tempesta e quiete, senza mai fermarci davvero, senza trovare il nostro punto di arrivo, il nostro punto fermo.\n\nCome in un limbo, su una giostra che gira e gira mentre noi continuiamo a sperare, ad amare e ad avere paura. Forse essere umani è proprio questo. Sapere che i giri non saranno infiniti eppure continuare a comportarci come se lo fossero."
     },
     "pubblicato": true
   }
