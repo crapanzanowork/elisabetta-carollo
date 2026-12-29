@@ -31,24 +31,6 @@
     "pubblicato": true
   },
   {
-    "id": "inventario",
-    "tipo": "poesia",
-    "esempio": true,
-    "titolo": {
-      "it": "Inventario della notte",
-      "en": "Inventory of the night"
-    },
-    "testo": {
-      "it": "Una tazza fredda sul comodino.\nTre parole che non ho detto.\nLa luce del corridoio, accesa per abitudine.\nIl tuo nome, piegato in quattro,\nnel taschino della giacca che non metto più.",
-      "en": "A cold cup on the bedside table.\nThree words I didn’t say.\nThe hallway light, left on out of habit.\nYour name, folded in four,\nin the pocket of the jacket I no longer wear."
-    },
-    "perche": {
-      "it": "Esempio di nota: da dove nasce la poesia, quando l’hai scritta, a chi pensavi.",
-      "en": "Sample note: where the poem comes from, when you wrote it, who you were thinking of."
-    },
-    "pubblicato": true
-  },
-  {
     "id": "mare",
     "tipo": "poesia",
     "esempio": true,
