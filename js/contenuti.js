@@ -6,9 +6,6 @@
 window.SITO = {
   nome: 'Elisabetta',
   cognome: 'Carollo',
-  email: 'ciao@esempio.it',            // DA CHIEDERE
-  linkedin: 'https://www.linkedin.com/', // DA CHIEDERE
-  instagram: 'https://www.instagram.com/', // DA CHIEDERE
 
   /* Video a scorrimento (Higgsfield): fotogrammi JPG numerati 0001.jpg…
      Finché sono 0 si vede la goccia disegnata dal codice. Vedi media/LEGGIMI.md */
@@ -150,53 +147,9 @@ window.SITO = {
     }
   },
 
-  /* Il magazine sfogliabile: metti gli screenshot in img/rivista/ (01.jpg, 02.jpg…) e scrivi qui i nomi */
-  rivista: { url: 'https://www.finlogicgroup.com/magazine/', pagine: [] },
-
-  /* Lato Jekyll: dove ha scritto. link: articoli firmati da linkare (vuoto = nessun link) */
-  lavori: [
-    { titolo: { it: 'Collaborazione con La Content', en: 'Working with La Content' }, dove: { it: 'Agenzia di comunicazione, Bari', en: 'Communication agency, Bari' },
-      cosa: { it: 'Articoli per il blog e testi per podcast. Il content editing di Forme di Futuro, il magazine di Gruppo Finlogic (numero speciale #11, dedicato al valore delle etichette nobilitate, 2026). La gestione di messaggi diretti e commenti su Facebook e Instagram per un cliente dell’agenzia.', en: 'Blog articles and podcast scripts. Content editing for Forme di Futuro, Gruppo Finlogic’s magazine (special issue #11, on the value of embellished labels, 2026). Handling direct messages and comments on Facebook and Instagram for one of the agency’s clients.' },
-      nota: { it: 'Il podcast non è ancora uscito: per ora resta nel cassetto.', en: 'The podcast isn’t out yet: for now it stays in the drawer.' } },
-    { titolo: { it: 'Articoli firmati', en: 'Bylined articles' }, dove: { it: 'Agenzia di stampa giovanile, come volontaria', en: 'Youth press agency, as a volunteer' },
-      cosa: { it: 'Articoli pubblicati online con il mio nome.', en: 'Articles published online under my name.' },
-      link: [] /* es. { titolo: 'Titolo dell’articolo', url: 'https://…' } */ },
-    { titolo: { it: 'Naming e claim per un liquore al caffè', en: 'Naming and claims for a coffee liqueur' }, dove: { it: 'Con Arc’s, agenzia di comunicazione di Torino', en: 'With Arc’s, communication agency, Turin' },
-      cosa: { it: 'Il nome del liquore, i nomi dei cocktail hero e i loro claim. È la mia parte di un progetto più ampio, fatto in squadra per un’azienda cliente.', en: 'The name of the liqueur, the names of its hero cocktails and their claims. My part of a larger team project for a client company.' },
-      nota: { it: 'Il progetto è ancora in cantiere: per ora il brand non si nomina.', en: 'The project is still in the works: the brand stays unnamed for now.' } },
-    { titolo: { it: 'Social per un cliente', en: 'Social media for a client' }, dove: { it: 'Con un’agenzia di Taranto', en: 'With an agency in Taranto' },
-      cosa: { it: '24 post e alcuni articoli per i canali di un cliente.', en: '24 posts and a few articles for a client’s channels.' },
-      nota: { it: 'Il cliente ha chiuso il progetto prima della pubblicazione.', en: 'The client ended the project before publication.' } },
-    { titolo: { it: 'Articoli di cinofilia', en: 'Articles about dogs' }, dove: { it: 'Realtà editoriali', en: 'Publishers' },
-      cosa: { it: 'Racconti e approfondimenti sul mondo dei cani.', en: 'Stories and features about the world of dogs.' } }
-  ],
-
-  /* Prima e dopo: un lavoro rivisto da Elisabetta. prima = bozza di partenza del 20/12 (Post-IG-Natale-frasi su A001); perche = scritti da Claude su indicazione di Mattia (29/12), Elisabetta può riscriverli */
-  primaDopo: {
-    link: 'https://www.crapanzano.work/natale/',
-    coppie: [
-      { titolo: 'Odio le foto di gruppo', prima: 'Poi un Natale qualcuno manca, e quella foto storta diventa l’unica in cui ci siete ancora tutti.', dopo: 'Un Natale la riguardi e qualcuno non c’è più. Cerchi il suo sorriso in quella foto che proprio non volevi fare.\nÈ l’unica in cui ci siete ancora tutti.', perche: 'Ho messo chi legge dentro il gesto: riguardare la foto, cercare un sorriso. L’ultima frase l’ho staccata, così arriva da sola.' },
-      { titolo: 'Le foto di Natale non servono', prima: 'Fino al giorno in cui cerchi la voce di qualcuno e trovi solo un video storto di sette secondi. Lo guardi cento volte.', dopo: 'Fino al giorno in cui cerchi una voce che non puoi più chiamare e trovi un video mosso di sette secondi. E desideri solo continuare a riempire la stanza di quella voce, sette secondi alla volta.', perche: 'Guardare un video cento volte racconta un gesto. Io volevo far sentire quella voce che riempie la stanza, e ho ripreso i sette secondi in chiusura, come un ritmo.' },
-      { titolo: 'Non rispondo al telefono', prima: 'Tranne quando chiama la nonna. Un giorno vorrai avere salvato la sua voce.', dopo: 'Tranne quando chiama la nonna. Registra quel “hai mangiato?”, un giorno vorrai risentirlo.', perche: 'Al posto di «la sua voce» c’è una domanda che fanno tutte le nonne. È più concreta, e ognuno ci sente la propria.' }
-    ]
-  },
-
-  servizi: [
-    { titolo: { it: 'Campagne di sensibilizzazione', en: 'Awareness campaigns' }, testo: { it: 'Parole che arrivano addosso, per cause che contano. È il lavoro che sento più mio.', en: 'Words that hit home, for causes that matter. The work I feel is most mine.' } },
-    { titolo: { it: 'Copy per i social', en: 'Social copy' }, testo: { it: 'Post, didascalie e rubriche con una voce che si riconosce.', en: 'Posts, captions and series with a recognisable voice.' } },
-    { titolo: { it: 'Articoli e blog', en: 'Articles and blogs' }, testo: { it: 'Articoli che si leggono fino in fondo, anche quando l’argomento è tecnico.', en: 'Articles people read to the end, even on technical topics.' } },
-    { titolo: { it: 'Magazine e contenuti editoriali', en: 'Magazines and editorial content' }, testo: { it: 'Content editing e revisione dei testi, come per Forme di Futuro.', en: 'Content editing and revision, as with Forme di Futuro.' } },
-    { titolo: { it: 'Script per podcast e video', en: 'Podcast and video scripts' }, testo: { it: 'Testi scritti per essere ascoltati, non solo letti.', en: 'Words written to be heard, not just read.' } },
-    { titolo: { it: 'Storie e lettere per brand', en: 'Stories and letters for brands' }, testo: { it: 'Racconti brevi e lettere per marchi che vogliono parlare alle persone.', en: 'Short stories and letters for brands that want to talk to people.' } }
-  ],
-
-  percorso: [
-    { anno: { it: 'Laurea', en: 'Degree' }, titolo: { it: 'Scienze e Tecniche Psicologiche', en: 'Psychological Sciences and Techniques' }, dove: { it: 'Per capire le persone prima di scrivere per loro', en: 'To understand people before writing for them' } },
-    { anno: { it: '2026', en: '2026' }, titolo: { it: 'Master in E-commerce Management e Strategie Digitali', en: 'Master’s in E-commerce Management and Digital Strategy' }, dove: { it: 'Bari: siti, sponsorizzate, social ed e-commerce', en: 'Bari: websites, paid ads, social media and e-commerce' } },
-    { anno: { it: 'Esperienza', en: 'Experience' }, titolo: { it: 'La Content, agenzia di comunicazione', en: 'La Content, communication agency' }, dove: { it: 'Blog, podcast, magazine e social per i clienti', en: 'Blog, podcast, magazine and social media for clients' } },
-    { anno: { it: 'In corso', en: 'Ongoing' }, titolo: { it: 'Formazione sull’intelligenza artificiale', en: 'Training in artificial intelligence' }, dove: { it: 'Agenti AI e contenuti creati con l’AI', en: 'AI agents and AI-made content' } },
-    { anno: { it: 'Oggi', en: 'Today' }, titolo: { it: 'Libraia', en: 'Bookseller' }, dove: { it: 'Tra gli scaffali, ogni giorno', en: 'Among the shelves, every day' } }
-  ],
+  /* Lavori, Prima e dopo, servizi, percorso, magazine e contatti stanno in dati/lavoro.json:
+     li cambia Elisabetta dall'area privata /scrivania/. Qui restano vuoti finché il file non arriva. */
+  email: '', linkedin: '', instagram: '', rivista: { url: '', pagine: [] }, lavori: [], primaDopo: { link: '', coppie: [] }, servizi: [], percorso: [],
 
   /* Lato Hyde: lo scrittoio. I testi stanno in dati/scrittoio.json: li scrive Elisabetta dall'area privata /scrivania/ */
   tipi: { poesia: { it: 'Poesie', en: 'Poems', uno: { it: 'Poesia', en: 'Poem' } }, racconto: { it: 'Racconti', en: 'Stories', uno: { it: 'Racconto', en: 'Story' } }, pensiero: { it: 'Pensieri', en: 'Thoughts', uno: { it: 'Pensiero', en: 'Thought' } } },

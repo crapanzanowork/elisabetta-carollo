@@ -46,9 +46,11 @@ $$('[data-logo]').forEach(el => el.innerHTML = PENNINO + `<span>${esc(S.nome)} <
 $$('[data-pennino]').forEach(el => el.innerHTML = PENNINO);
 $$('[data-nome]').forEach(el => el.textContent = S.nome);
 $$('[data-nomecompleto]').forEach(el => el.textContent = S.nome + ' ' + S.cognome);
-$$('[data-email]').forEach(el => { el.textContent = S.email; if (el.tagName === 'A') el.href = 'mailto:' + S.email });
-$$('[data-linkedin]').forEach(el => el.href = S.linkedin);
-$$('[data-instagram]').forEach(el => el.href = S.instagram);
+function contatti() {
+  $$('[data-email]').forEach(el => { el.textContent = S.email; if (el.tagName === 'A') el.href = 'mailto:' + S.email });
+  $$('[data-linkedin]').forEach(el => el.href = S.linkedin);
+  $$('[data-instagram]').forEach(el => el.href = S.instagram);
+}
 
 /* ───── Testata, menu, barra di lettura, comparse ───── */
 const testata = $('.testata'), barra = $('.barra'), BUIO_T = '.hyde,.ceralacca,.goccia.buia';
@@ -297,7 +299,7 @@ void main(){
 }
 
 /* ───── Dottor Jekyll: dove ha scritto, servizi, percorso ───── */
-disegnatori.push(() => {
+function jekyll() {
   const lv = $('#lavori');
   if (lv) lv.innerHTML = S.lavori.map(l => `<article class="lavoro scheda entra">
     <span class="dove">${esc(tr(l.dove))}</span><h3>${esc(tr(l.titolo))}</h3><p>${esc(tr(l.cosa))}</p>
@@ -311,7 +313,10 @@ disegnatori.push(() => {
   const sv = $('#servizi'); if (sv) sv.innerHTML = S.servizi.map(s => `<div class="servizio entra"><h3>${esc(tr(s.titolo))}</h3><p>${esc(tr(s.testo))}</p></div>`).join('');
   const pc = $('#tappe'); if (pc) pc.innerHTML = S.percorso.map(s => `<li class="entra"><b>${esc(tr(s.anno))}</b><div>${esc(tr(s.titolo))}<span>${esc(tr(s.dove))}</span></div></li>`).join('');
   osserva();
-});
+}
+disegnatori.push(jekyll);
+// lavori, Prima e dopo, servizi, percorso, magazine e contatti: li scrive Elisabetta dalla scrivania
+fetch('dati/lavoro.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { Object.assign(S, d); contatti(); jekyll(); rivista() });
 
 /* ───── Una notizia, sei voci ───── */
 let voce = 1, giroVoce = 0;

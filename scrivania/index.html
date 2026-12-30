@@ -30,13 +30,28 @@
 .foglietto .apri{flex:1;display:grid;gap:2px;text-align:left;background:none;border:0;padding:12px 16px;cursor:pointer;color:inherit;font:inherit}
 .foglietto b{font-family:var(--serif);font-size:22px;font-weight:500}
 .foglietto .condizione{font-size:14px;color:var(--grigio)}
-.foglietto .sposta{width:44px;border:0;background:none;cursor:pointer;font-size:18px;color:var(--grigio);border-radius:8px}
-.foglietto .sposta:hover:not(:disabled){color:var(--inchiostro)}
-.foglietto .sposta:disabled{opacity:.25;cursor:default}
+.sposta{width:44px;border:0;background:none;cursor:pointer;font-size:18px;color:var(--grigio);border-radius:8px}
+.sposta:hover:not(:disabled){color:var(--inchiostro)}
+.sposta:disabled{opacity:.25;cursor:default}
 .azioni{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .avviso{min-height:1.6em;margin:16px 0 0;color:var(--inchiostro);font-weight:600}
 .spiega{color:var(--grigio);margin:16px 0 0}
 #indietro{margin-bottom:24px}
+.menu{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 40px}
+#voci{list-style:none;margin:24px 0;padding:0;display:grid;gap:16px}
+.voce{padding:20px 20px 12px}
+.voce label{margin-bottom:16px}
+.voce textarea{font-size:17px}
+.comandi{display:flex;gap:4px;align-items:center;justify-content:flex-end;border-top:1px solid var(--linea);padding-top:8px}
+.comandi .sposta{width:44px;height:40px}
+.comandi .togli{margin-right:auto;border:0;background:none;color:var(--grigio);cursor:pointer;font:inherit;font-size:15px;padding:8px 0}
+.comandi .togli:hover{color:var(--inchiostro)}
+.pagina-m{display:flex;gap:16px;align-items:center}
+.pagina-m img{width:72px;height:96px;object-fit:cover;border-radius:6px;border:1px solid var(--linea);background:var(--linea)}
+.pagina-m span{flex:1}
+#s-spiega{margin:0 0 24px}
+.scrivania label.carica{display:inline-flex;align-items:center;cursor:pointer;margin:0;font-weight:inherit;font-size:inherit}
+.carica input{position:absolute;opacity:0;width:1px;height:1px}
 </style>
 </head>
 <body>
@@ -45,10 +60,19 @@
     <a class="marchio" href="../">Elisabetta <i>Carollo</i></a>
     <button class="chip" id="esci" type="button" hidden>Esci</button>
   </header>
+  <nav class="menu" id="menu" aria-label="Cosa vuoi cambiare" hidden>
+    <button class="chip" type="button" data-vai="scrittoio">Scrittoio</button>
+    <button class="chip" type="button" data-vai="primaDopo">Prima e dopo</button>
+    <button class="chip" type="button" data-vai="lavori">Lavori</button>
+    <button class="chip" type="button" data-vai="servizi">Servizi</button>
+    <button class="chip" type="button" data-vai="percorso">Percorso</button>
+    <button class="chip" type="button" data-vai="rivista">Magazine</button>
+    <button class="chip" type="button" data-vai="contatti">Contatti</button>
+  </nav>
 
   <section id="porta">
     <h1>La scrivania</h1>
-    <p>Qui scrivi e pubblichi le tue poesie, i racconti e i pensieri. Si entra con la parola d’ordine che ti ha dato Mattia.</p>
+    <p>Qui scrivi e pubblichi le tue poesie, i racconti e i pensieri, e cambi le altre parti del sito: lavori, Prima e dopo, servizi, percorso, magazine e contatti. Si entra con la parola d’ordine che ti ha dato Mattia.</p>
     <form id="entra">
       <label>Parola d’ordine <input type="password" id="parola" autocomplete="current-password" required></label>
       <label class="spunta"><input type="checkbox" id="ricorda" checked> Ricordami su questo dispositivo</label>
@@ -77,6 +101,20 @@
       <label class="spunta"><input type="checkbox" id="pubblicato"> Visibile sul sito</label>
       <div class="azioni"><button class="btn" id="salva">Salva</button><button type="button" class="btn vuoto" id="elimina">Elimina</button></div>
       <p class="avviso" id="avviso-foglio" role="status"></p>
+    </form>
+  </section>
+  <section id="sezione" hidden>
+    <form id="modulo-s">
+      <h1 id="s-titolo"></h1>
+      <p class="spiega" id="s-spiega"></p>
+      <div id="s-sopra"></div>
+      <ol id="voci"></ol>
+      <div class="azioni">
+        <button class="btn" id="s-salva">Salva e pubblica</button>
+        <button type="button" class="btn vuoto" id="s-aggiungi"></button>
+        <label class="btn vuoto carica" id="s-carica" hidden>Carica pagine <input type="file" id="s-file" accept="image/*" multiple></label>
+      </div>
+      <p class="avviso" id="avviso-s" role="status"></p>
     </form>
   </section>
 </main>
