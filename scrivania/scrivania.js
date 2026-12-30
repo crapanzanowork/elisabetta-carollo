@@ -82,18 +82,20 @@ function foglio(id) {
   const x = testi.find(y => y.id === id);
   aperto = x ? id : null; sporco = false;
   $('#tipo').value = x?.tipo || 'poesia'; $('#titolo').value = x?.titolo.it || ''; $('#testo').value = x?.testo.it || '';
-  $('#perche').value = x?.perche?.it || ''; $('#epoca').value = x?.epoca?.it || ''; $('#pubblicato').checked = x ? x.pubblicato !== false : true;
+  $('#perche').value = x?.perche?.it || ''; $('#epoca').value = x?.epoca?.it || '';
+  ['titolo', 'testo', 'perche', 'epoca'].forEach(k => $('#' + k + '-en').value = x?.[k]?.en || ''); $('#pubblicato').checked = x ? x.pubblicato !== false : true;
   $('#elimina').hidden = !x; etichetta(); perTipo(); di('#avviso-foglio', ''); mostra('foglio');
 }
 // i campi cambiano con il tipo: sotto le poesie la nota è «Dietro i versi», solo i pensieri hanno la versione d'epoca
 const perTipo = () => { const t = $('#tipo').value, poesia = t === 'poesia';
-  $('#nome-perche').textContent = poesia ? 'Dietro i versi' : 'Da dove nasce';
+  $('#nome-perche').textContent = $('#nome-perche-en').textContent = poesia ? 'Dietro i versi' : 'Da dove nasce';
   $('#spiega-perche').textContent = poesia ? 'Facoltativo: cosa racconta la poesia, da dove arriva. Sul sito ha un suo spazio sotto i versi.' : 'Facoltativo: compare in fondo al testo, come una nota.';
-  $('#perche').rows = poesia ? 8 : 3; $('#campo-epoca').hidden = t !== 'pensiero' };
+  $('#perche').rows = poesia ? 8 : 3; $('#campo-epoca').hidden = $('#campo-epoca-en').hidden = t !== 'pensiero' };
 $('#tipo').addEventListener('change', perTipo);
 const etichetta = () => { $('#salva').textContent = $('#pubblicato').checked ? 'Salva e pubblica' : 'Salva come bozza' };
-// l'inglese di un campo resta solo se l'italiano non è cambiato
-const campo = (v, prima) => prima && prima.it === v && prima.en ? { it: v, en: prima.en } : { it: v };
+// ogni testo ha la sua versione inglese, facoltativa: se manca, chi legge in inglese vede l'italiano
+const bi = (it, en) => en ? { it, en } : { it };
+const en = id => $('#' + id + '-en').value;
 const nuovoId = t => {
   const base = t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'testo';
   let id = base, n = 2; while (testi.some(x => x.id === id)) id = `${base}-${n++}`; return id;
@@ -102,9 +104,9 @@ const nuovoId = t => {
 $('#modulo').onsubmit = async e => {
   e.preventDefault();
   const vecchio = testi.find(x => x.id === aperto), titolo = $('#titolo').value.trim(), testo = $('#testo').value.replace(/\s+$/, ''), perche = $('#perche').value.trim(), epoca = $('#tipo').value === 'pensiero' ? $('#epoca').value.replace(/\s+$/, '') : '';
-  const x = { ...(vecchio || {}), id: vecchio?.id || nuovoId(titolo), tipo: $('#tipo').value, titolo: campo(titolo, vecchio?.titolo), testo: campo(testo, vecchio?.testo), pubblicato: $('#pubblicato').checked };
-  if (perche) x.perche = campo(perche, vecchio?.perche); else delete x.perche;
-  if (epoca) x.epoca = campo(epoca, vecchio?.epoca); else delete x.epoca;
+  const x = { ...(vecchio || {}), id: vecchio?.id || nuovoId(titolo), tipo: $('#tipo').value, titolo: bi(titolo, en('titolo').trim()), testo: bi(testo, en('testo').replace(/\s+$/, '')), pubblicato: $('#pubblicato').checked };
+  if (perche) x.perche = bi(perche, en('perche').trim()); else delete x.perche;
+  if (epoca) x.epoca = bi(epoca, en('epoca').replace(/\s+$/, '')); else delete x.epoca;
   if (vecchio && (vecchio.titolo.it !== titolo || vecchio.testo.it !== testo)) delete x.esempio;
   $('#salva').disabled = true; di('#avviso-foglio', 'Salvo…');
   try {
@@ -122,9 +124,9 @@ $('#elimina').onclick = async () => {
 };
 
 /* ───── Le altre parti del sito: dati/lavoro.json ─────
-   campi: [chiave, nome, righe, spiegazione]. lingue: i valori sono { it, en } (l'inglese lo aggiorna Mattia). */
+   campi: [chiave, nome, righe, spiegazione]. lingue: i valori sono { it, en }, l'inglese lo scrive lei (i link restano come sono). */
 const SEZ = {
-  primaDopo: { nome: 'Prima e dopo', voce: 'Confronto', nuovo: 'Aggiungi un confronto',
+  primaDopo: { nome: 'Prima e dopo', voce: 'Confronto', nuovo: 'Aggiungi un confronto', lingue: true,
     spiega: 'I confronti tra la bozza di partenza e la tua versione, nella parte della Dottoressa Jekyll. Sul sito compaiono in quest’ordine.',
     lista: d => d.primaDopo.coppie, metti: (d, v) => ({ ...d, primaDopo: { ...d.primaDopo, coppie: v } }),
     sopra: [['primaDopo.link', 'Link alla pagina dove si vedono i testi', 'url']],
@@ -150,7 +152,9 @@ const SEZ = {
 };
 const prendi = (d, k) => k.split('.').reduce((o, x) => o?.[x], d);
 const posa = (d, k, v) => { const [a, b] = k.split('.'); return b ? { ...d, [a]: { ...d[a], [b]: v } } : { ...d, [a]: v } };
-const valore = (x, k, lingue) => k === 'link' ? (x.link || []).map(a => `${a.titolo} | ${a.url}`).join('\n') : (lingue ? x[k]?.it : x[k]) ?? '';
+// i confronti più vecchi hanno testi semplici, senza inglese
+const valore = (x, k, lingue, l = 'it') => k === 'link' ? (x.link || []).map(a => `${a.titolo} | ${a.url}`).join('\n')
+  : (!lingue ? x[k] : typeof x[k] === 'string' ? (l === 'it' ? x[k] : '') : x[k]?.[l]) ?? '';
 
 function sezione(nome, msg = '') {
   sez = nome; sporco = false; const S = SEZ[nome];
@@ -170,7 +174,7 @@ function raccogli() {
       const v = li.querySelector(`[data-k="${k}"]`).value.trim();
       if (k === 'link') { const a = v.split('\n').map(r => r.split('|').map(s => s.trim())).filter(([t, u]) => t && /^https?:\/\//.test(u || '')).map(([titolo, url]) => ({ titolo, url })); if (a.length) x.link = a; else delete x.link; return }
       if (!v) { delete x[k]; return }
-      x[k] = S.lingue ? campo(v, x[k]) : v;
+      x[k] = S.lingue ? bi(v, li.querySelector(`[data-ke="${k}"]`).value.trim()) : v;
     });
   });
 }
@@ -179,10 +183,13 @@ function voce() {
   $('#voci').replaceChildren(...voci.map((x, i) => {
     const giro = d => () => { raccogli(); [voci[i], voci[i + d]] = [voci[i + d], voci[i]]; sporco = true; voce() };
     const togli = crea('button', { type: 'button', className: 'togli', textContent: 'Togli', onclick: () => { if (!confirm(`Togliere questa voce? Dal sito sparisce quando salvi.`)) return; raccogli(); voci.splice(i, 1); sporco = true; voce() } });
+    const casella = (k, righe, l, dataset) => righe > 1 ? crea('textarea', { rows: righe, value: valore(x, k, S.lingue, l), dataset }) : crea('input', { value: valore(x, k, S.lingue, l), dataset });
     const corpo = sez === 'rivista'
       ? [crea('div', { className: 'pagina-m' }, crea('img', { src: anteprime[x] || '../' + x, alt: '' }), crea('span', { textContent: `Pagina ${i + 1}` }))]
-      : S.campi.map(([k, nome, righe, spiega]) => crea('label', {}, nome, ...(spiega ? [crea('span', { textContent: spiega })] : []),
-          righe > 1 ? crea('textarea', { rows: righe, value: valore(x, k, S.lingue), dataset: { k } }) : crea('input', { value: valore(x, k, S.lingue), dataset: { k } })));
+      : S.campi.map(([k, nome, righe, spiega]) => crea('label', {}, nome, ...(spiega ? [crea('span', { textContent: spiega })] : []), casella(k, righe, 'it', { k })));
+    if (S.lingue) corpo.push(crea('details', { className: 'inglese' }, crea('summary', { textContent: 'In inglese' }),
+      crea('p', { className: 'spiega', textContent: 'Facoltativo. Se un campo resta vuoto, chi legge in inglese vede l’italiano.' }),
+      ...S.campi.filter(([k]) => k !== 'link').map(([k, nome, righe]) => crea('label', {}, nome, casella(k, righe, 'en', { ke: k })))));
     return crea('li', { className: 'voce scheda' }, ...corpo,
       crea('div', { className: 'comandi' }, togli, sposta('↑', 'Sposta su', i === 0, giro(-1)), sposta('↓', 'Sposta giù', i === n - 1, giro(1))));
   }));

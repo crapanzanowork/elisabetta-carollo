@@ -41,6 +41,10 @@
 #voci{list-style:none;margin:24px 0;padding:0;display:grid;gap:16px}
 .voce{padding:20px 20px 12px}
 .voce label{margin-bottom:16px}
+.inglese{margin:0 0 24px;border-top:1px solid var(--linea);padding-top:16px}
+.inglese summary{cursor:pointer;font-weight:600;font-size:15px;padding:4px 0}
+.inglese[open] summary{margin-bottom:16px}
+.inglese .spiega{margin:0 0 16px;font-family:inherit;font-size:15px;line-height:1.5}
 .voce textarea{font-size:17px}
 .comandi{display:flex;gap:4px;align-items:center;justify-content:flex-end;border-top:1px solid var(--linea);padding-top:8px}
 .comandi .sposta{width:44px;height:40px}
@@ -98,6 +102,13 @@
       <label>Testo <textarea id="testo" required rows="18"></textarea></label>
       <label id="campo-epoca" hidden>Versione d’epoca <span>Facoltativa: lo stesso pensiero scritto come nel 1886. Sul sito chi legge sceglie quale versione aprire.</span><textarea id="epoca" rows="14"></textarea></label>
       <label><b id="nome-perche">Da dove nasce</b> <span id="spiega-perche">Facoltativo: compare in fondo al testo, come una nota.</span><textarea id="perche" rows="3"></textarea></label>
+      <details class="inglese"><summary>In inglese</summary>
+        <p class="spiega">Facoltativo: la stessa cosa scritta da te in inglese. Se un campo resta vuoto, chi legge in inglese vede l’italiano.</p>
+        <label>Titolo <input id="titolo-en" maxlength="120"></label>
+        <label>Testo <textarea id="testo-en" rows="12"></textarea></label>
+        <label id="campo-epoca-en" hidden>Versione d’epoca <textarea id="epoca-en" rows="8"></textarea></label>
+        <label><b id="nome-perche-en">Da dove nasce</b> <textarea id="perche-en" rows="3"></textarea></label>
+      </details>
       <label class="spunta"><input type="checkbox" id="pubblicato"> Visibile sul sito</label>
       <div class="azioni"><button class="btn" id="salva">Salva</button><button type="button" class="btn vuoto" id="elimina">Elimina</button></div>
       <p class="avviso" id="avviso-foglio" role="status"></p>

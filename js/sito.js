@@ -14,7 +14,7 @@ const mescola = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).
 const qs = new URLSearchParams(location.search).get('lang');
 let L = qs === 'en' || qs === 'it' ? qs : mem.get('lingua') || ((navigator.language || 'it').startsWith('it') ? 'it' : 'en');
 const t = (k, v = {}) => (S.t[L][k] ?? S.t.it[k] ?? k).replace(/\{(\w)\}/g, (_, x) => v[x] ?? '');
-const tr = o => o[L] ?? o.it;
+const tr = o => typeof o === 'string' ? o : o[L] ?? o.it;
 const disegnatori = [];
 function applicaLingua() {
   R.lang = L;
@@ -306,10 +306,10 @@ function jekyll() {
     ${l.link?.length ? `<ul>${l.link.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titolo)}</a></li>`).join('')}</ul>` : ''}
     ${l.riservato ? `<span class="nota">${esc(t('riservato'))}</span>` : l.nota ? `<span class="nota">${esc(tr(l.nota))}</span>` : ''}</article>`).join('');
   const pd = $('#confronti'), P = S.primaDopo, riga = s => esc(s).replace(/\n/g, '<br>');
-  if (pd) { $('#pd-link').href = P.link; pd.innerHTML = P.coppie.map(c => `<article class="confronto scheda entra"><h3>${esc(c.titolo)}</h3>
-    <div class="colonne"><div class="prima"><span class="etichetta">${esc(t('pd.prima'))}</span>${c.prima ? `<p>${riga(c.prima)}</p>` : `<p class="manca">${esc(t('pd.manca.prima'))}</p>`}</div>
-    <div class="dopo"><span class="etichetta">${esc(t('pd.dopo'))}</span><p>${riga(c.dopo)}</p></div></div>
-    <p class="ragione"><b>${esc(t('pd.perche'))}.</b> ${c.perche ? esc(c.perche) : `<span class="manca">${esc(t('pd.manca.perche'))}</span>`}</p></article>`).join('') }
+  if (pd) { $('#pd-link').href = P.link; pd.innerHTML = P.coppie.map(c => `<article class="confronto scheda entra"><h3>${esc(tr(c.titolo))}</h3>
+    <div class="colonne"><div class="prima"><span class="etichetta">${esc(t('pd.prima'))}</span>${c.prima ? `<p>${riga(tr(c.prima))}</p>` : `<p class="manca">${esc(t('pd.manca.prima'))}</p>`}</div>
+    <div class="dopo"><span class="etichetta">${esc(t('pd.dopo'))}</span><p>${riga(tr(c.dopo))}</p></div></div>
+    <p class="ragione"><b>${esc(t('pd.perche'))}.</b> ${c.perche ? esc(tr(c.perche)) : `<span class="manca">${esc(t('pd.manca.perche'))}</span>`}</p></article>`).join('') }
   const sv = $('#servizi'); if (sv) sv.innerHTML = S.servizi.map(s => `<div class="servizio entra"><h3>${esc(tr(s.titolo))}</h3><p>${esc(tr(s.testo))}</p></div>`).join('');
   const pc = $('#tappe'); if (pc) pc.innerHTML = S.percorso.map(s => `<li class="entra"><b>${esc(tr(s.anno))}</b><div>${esc(tr(s.titolo))}<span>${esc(tr(s.dove))}</span></div></li>`).join('');
   osserva();
