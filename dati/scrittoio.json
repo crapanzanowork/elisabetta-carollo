@@ -1,5 +1,19 @@
 [
   {
+    "id": "in-viaggio-verso-il-centro",
+    "tipo": "poesia",
+    "titolo": {
+      "it": "In viaggio verso il centro"
+    },
+    "testo": {
+      "it": "Quel viaggio è già stato compiuto,\nchissà, forse ciò che ho visto non mi è piaciuto.\nE una volta raggiunta la meta cos’altro cercare?\nA che serve tornare indietro e ricominciare?\n\nSe dell’esistenza è il centro\ndi questo viaggio cerco il senso,\ne la speranza presa per partire?\nGiunti a destinazione,\npresa e lasciata lì a marcire.\nUn fardello troppo pesante da riportare\no forse da accettare.\n\nLa sconfitta divenne eco,\nl’eco divenne colonna sonora\nche incessantemente ora risuona.\n\nQuesta è la vita, non utopia\ne se vago senza meta né speranza\nnon esiste ascesa per un’anima lesa\ne con il cuore sull’orlo di un precipizio\naspetto solo che tutto abbia inizio.\n\nElisabetta Carollo\n\n​Se questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
+    },
+    "pubblicato": true,
+    "perche": {
+      "it": "Dietro questi versi c’è la sensazione di essere arrivata dove credevo di dover arrivare e di non aver trovato la risposta che cercavo. Il centro, per me, è quel punto in cui si pensa che finalmente tutto avrà senso. Invece, una volta lì, resta una delusione difficile da accettare e una speranza che non riesco più a portare con me.\n\nDa quel momento la sconfitta continua a farsi sentire, anche quando vorrei soltanto silenzio. Eppure, nonostante lo smarrimento e la fatica di non vedere una strada, dentro di me resta l’attesa che qualcosa possa ancora cominciare."
+    }
+  },
+  {
     "id": "l-eclissi-di-una-bolla-di-sapone",
     "tipo": "poesia",
     "titolo": {
