@@ -37,8 +37,7 @@
       "cosa": {
         "it": "Articoli pubblicati online con il mio nome.",
         "en": "Articles published online under my name."
-      },
-      "link": []
+      }
     },
     {
       "titolo": {
@@ -56,38 +55,6 @@
       "nota": {
         "it": "Il progetto è ancora in cantiere: per ora il brand non si nomina.",
         "en": "The project is still in the works: the brand stays unnamed for now."
-      }
-    },
-    {
-      "titolo": {
-        "it": "Social per un cliente",
-        "en": "Social media for a client"
-      },
-      "dove": {
-        "it": "Con un’agenzia di Taranto",
-        "en": "With an agency in Taranto"
-      },
-      "cosa": {
-        "it": "24 post e alcuni articoli per i canali di un cliente.",
-        "en": "24 posts and a few articles for a client’s channels."
-      },
-      "nota": {
-        "it": "Il cliente ha chiuso il progetto prima della pubblicazione.",
-        "en": "The client ended the project before publication."
-      }
-    },
-    {
-      "titolo": {
-        "it": "Articoli di cinofilia",
-        "en": "Articles about dogs"
-      },
-      "dove": {
-        "it": "Realtà editoriali",
-        "en": "Publishers"
-      },
-      "cosa": {
-        "it": "Racconti e approfondimenti sul mondo dei cani.",
-        "en": "Stories and features about the world of dogs."
       }
     }
   ],
