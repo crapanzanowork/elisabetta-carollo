@@ -1,5 +1,19 @@
 [
   {
+    "id": "l-eclissi-di-una-bolla-di-sapone",
+    "tipo": "poesia",
+    "titolo": {
+      "it": "L’eclissi di una bolla di sapone"
+    },
+    "testo": {
+      "it": "Lo scoppiettio della candela,\nlo scricchiolio di una finestra,\nil picchiettare di una biglia sul pavimento.\nIl fremito dello stomaco,\nanche i respiri sono muti.\nQuanto silenzio in quell’oblio.\nCome fosse l’epicentro di una bolla di sapone\nin cui si ritrova la grazia del tempo che non scorre.\nMuore, nella marcia del silenzio.\n\nElisabetta Carollo\n\nSe questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
+    },
+    "pubblicato": true,
+    "perche": {
+      "it": "A volte resti sola con te stessa e il mondo sembra chiudersi intorno, come dentro una bolla di sapone. Allora senti tutto. La candela che scoppietta, la finestra che scricchiola, una biglia che picchietta sul pavimento. Persino lo stomaco che freme e il respiro che si fa muto.\n\nIn quel silenzio il tempo sembra fermarsi, con una grazia fragile che dura poco. Poi quel momento muore, mentre il silenzio continua la sua marcia."
+    }
+  },
+  {
     "id": "la-poesia",
     "tipo": "poesia",
     "titolo": {
