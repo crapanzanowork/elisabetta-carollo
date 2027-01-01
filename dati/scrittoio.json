@@ -1,5 +1,19 @@
 [
   {
+    "id": "il-tempo",
+    "tipo": "poesia",
+    "titolo": {
+      "it": "Il tempo"
+    },
+    "testo": {
+      "it": "\nCogli anche tu il ticchettio delle lancette?\nÈ lo stridere del tempo.\nIn quale angolo la tua mente ti ha offerto rifugio?\nNon permettere all’inquietudine di avvelenare quel pregevole spazio,\ninizia a impreziosirlo,\nforgiando perpetue memorie,\nnutrendoti di momenti che ti appartengono\ne che non sono affidati alla sorte.\nSoffermati a guardare le impronte dei tuoi figli\nspuntare lungo la linea di fior d’acqua\ne chiediti se hai mai scrutato i loro volti.\nAbbandona le astratte memorie\nfondate su erronee credenze.\nOccorre trovare il coraggio di orientare lo sguardo,\ndi dar vita a quelle sagome danzanti\ne di lasciare andare\nl’inessenziale.\n\nElisabetta Carollo\n\n\n\n​Se questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
+    },
+    "pubblicato": true,
+    "perche": {
+      "it": "A volte senti le lancette anche quando vorresti non sentirle. Il tempo passa, fa rumore, e l’inquietudine si infila proprio lì, nell’angolo in cui la mente cerca un po’ di pace.\n\nLa poesia chiede di proteggere quell’angolo e riempirlo di momenti vissuti davvero, non lasciati al caso. Sono quelli che restano. Poi invita a guardare i figli mentre ci sono, a soffermarsi sui loro volti prima che diventino soltanto impronte nella memoria.\n\nAlla fine resta una scelta: lasciare andare i ricordi costruiti su idee sbagliate e tutto ciò che pesa senza servire, per guardare finalmente ciò che conta."
+    }
+  },
+  {
     "id": "in-viaggio-verso-il-centro",
     "tipo": "poesia",
     "titolo": {
