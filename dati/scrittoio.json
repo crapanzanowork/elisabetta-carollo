@@ -1,5 +1,19 @@
 [
   {
+    "id": "la-poesia",
+    "tipo": "poesia",
+    "titolo": {
+      "it": "La poesia"
+    },
+    "testo": {
+      "it": "Discreta ma sempre scrupolosa\ncome il mozzo di una nave,\nopera in silenzio.\nUn’ombra viva abita un vascello errante.\nFischietta piano,\nmentre stringe il nodo d’arresto.\nE se nessuno canterà la sua epopea,\ni suoi occhi scruteranno l’orizzonte,\nalla ricerca del faro che orienta.\nLe sue mani, sapienti e tenaci,\ntesseranno un nuovo nodo,\ne la gassa d’amante\nabbraccerà la bitta,\ncome un ritorno.\nElisabetta Carollo\n\n\nSe questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
+    },
+    "pubblicato": true,
+    "perche": {
+      "it": "Questa poesia è nata da un esercizio della Piccola Accademia di Poesia. La traccia era “che cos’è la poesia” e io non volevo rispondere con una definizione. Mi sembrava più giusto cercarla in un gesto, in qualcuno che lavora senza fare rumore.\nCosì l’ho immaginata come il mozzo di una nave. Non il capitano, non chi sta al centro e viene guardato da tutti, ma una presenza discreta che stringe i nodi, tiene d’occhio l’orizzonte e cerca una luce per non perdere la rotta.\nForse gli applausi li cerca anche. Chi scrive desidera essere letto, inutile fingere il contrario. Ma in questa epoca ne arrivano pochi e allora lei continua lo stesso, fischiettando piano mentre le mani fanno il loro lavoro.\nPer me la poesia è questo. Pazienza. Guardare il mondo a lungo, finché qualcosa comincia a parlare, e trovare le parole per tradurlo. Anche quando nessuno canterà la sua epopea, lei tesserà un altro nodo. E quando la gassa d’amante abbraccerà la bitta, in quel gesto tornerà a se stessa."
+    }
+  },
+  {
     "id": "non-avrai-altro-dio-all-infuori-di-me",
     "tipo": "poesia",
     "titolo": {
