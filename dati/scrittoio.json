@@ -1,5 +1,19 @@
 [
   {
+    "id": "apocalypto",
+    "tipo": "poesia",
+    "titolo": {
+      "it": "Apocalypto"
+    },
+    "testo": {
+      "it": "Una corsa impetuosa.\nIl tempo scandito dallo scalpitare del cuore.\nPoi il nulla.\nSolo la paura primordiale.\nLo strapiombo colmato dall’acqua che precipita.\nIl fiume sfida il suo stesso cammino.\nGuardo negli occhi i miei predatori.\nUn sospiro saggio\nspezza il silenzio\ne il fragore dei miei passi.\nI miei piedi sfidano la gravità,\ne come in un soffio\ntorno ad abitare il vuoto sacro del grembo materno.\nNella solennità del primo urlo\nil tempo si sgretola\ne il silenzio non trova più spazio\nnella ritrovata forza di ruggire alla vita.\n\nElisabetta Carollo\n\n\n\n​Se questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
+    },
+    "pubblicato": true,
+    "perche": {
+      "it": "Questa poesia nasce da un esercizio della Piccola Accademia di Poesia. Mi era stato chiesto di scrivere partendo da una scena di un film e ho scelto Apocalypto.\n\nDietro i versi c’è una fuga dominata dalla paura e dall’istinto di sopravvivenza. Il cuore scandisce il tempo della corsa, mentre lo strapiombo e il fiume diventano ostacoli quasi vivi, forze primordiali da affrontare insieme ai predatori.\n\nNel momento decisivo, un respiro più consapevole interrompe il panico. Il salto nel vuoto, invece di rappresentare soltanto una possibile morte, diventa un ritorno simbolico al grembo materno, una discesa nelle origini da cui rinascere. Così il primo urlo di un neonato e il ruggito di chi ha ritrovato la propria forza hanno, all’interno della poesia, la stessa intensità visiva."
+    }
+  },
+  {
     "id": "bambola-di-cera",
     "tipo": "poesia",
     "titolo": {
