@@ -12,6 +12,7 @@
 <link rel="preload" href="font/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="font/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/stile.css">
+<link rel="stylesheet" href="css/attestati.css">
 <script>/* tema prima del disegno: niente lampo chiaro di notte */try{var m=localStorage.getItem('tema'),h=new Date().getHours();if(m==='notte'||(!m&&(h<7||h>=19)))document.documentElement.dataset.tema='notte'}catch(e){}</script>
 </head>
 <body>
@@ -167,6 +168,154 @@
       <div class="cassetto" id="pezzi"></div>
       <p class="esempio" data-esempio data-t="esempio"></p>
 
+      <!-- Sulla parete: premi e attestati, ricostruiti dagli originali (css/attestati.css) -->
+      <div class="parete">
+        <div class="intesta entra">
+          <div><h2><span data-lingua="it">Sulla parete</span><span data-lingua="en" hidden>On the wall</span></h2>
+            <p><span data-lingua="it">Premi e attestati dei concorsi letterari, rifatti qui come sono. Sotto ognuno c’è la foto dell’originale.</span><span data-lingua="en" hidden>Prizes and certificates from literary competitions, rebuilt here as they are. Under each one there’s a photo of the original.</span></p></div>
+          <div class="frecce"><button class="tondo" id="parete-prima" aria-label="Indietro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><button class="tondo" id="parete-dopo" aria-label="Avanti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+        </div>
+        <div class="binario" id="parete" tabindex="0" aria-label="Premi e attestati">
+
+          <figure class="premio">
+            <div class="guarda" role="button" tabindex="0" aria-label="Ingrandisci: Il Federiciano, 2016">
+            <div class="att att-federiciano" style="--ar:1.415">
+              <img class="castello" src="img/attestati/castello.jpg" alt="" style="--x:7.7;--y:49;--w:29.4" loading="lazy">
+              <img src="img/attestati/rampicante.jpg" alt="" style="--x:20.4;--y:6;--w:72.4" loading="lazy">
+              <img src="img/attestati/stemma.jpg" alt="Stemma del Comune di Rocca Imperiale" style="--x:31.5;--y:25;--w:5.4" loading="lazy">
+              <p class="r med" style="--x:49.5;--y:26.2;--s:1.45">Con il patrocinio del Comune di</p>
+              <p class="r med" style="--x:49.5;--y:29.6;--s:2.35">ROCCA IMPERIALE</p>
+              <p class="r med" style="--x:49.5;--y:33.4;--s:2.35">il Paese della Poesia</p>
+              <p class="r med" style="--x:50;--y:40.3;--s:1.89">VIII Concorso Internazionale di Poesia Inedita</p>
+              <p class="r med" style="--x:50;--y:48.4;--s:3.59;color:#c0143f">Il Federiciano</p>
+              <p class="r med" style="--x:50;--y:53.9;--s:.95">Direttore Artistico Giuseppe Aletti</p>
+              <p class="r bk" style="--x:50;--y:61.3;--s:2.6">21-28 agosto 2016</p>
+              <p class="r bk" style="--x:50;--y:71.6;--s:1.35">Attestato di partecipazione</p>
+              <p class="r bk" style="--x:50;--y:74.6;--s:1.35">Poeta Federiciano</p>
+              <img src="img/attestati/firma-elisa.jpg" alt="Elisabetta Carollo" style="--x:36.5;--y:78.8;--w:24.3" loading="lazy">
+              <i class="molla n"></i><i class="molla s"></i><i class="molla o"></i><i class="molla e"></i>
+            </div></div>
+            <figcaption><b>Il Federiciano · 2016</b><span data-lingua="it">Attestato di partecipazione, Rocca Imperiale</span><span data-lingua="en" hidden>Certificate of participation, Rocca Imperiale</span> · <a href="img/attestati/orig-federiciano-2016.jpg" target="_blank" rel="noopener"><span data-lingua="it">originale</span><span data-lingua="en" hidden>original</span></a></figcaption>
+          </figure>
+
+          <figure class="premio">
+            <div class="guarda" role="button" tabindex="0" aria-label="Ingrandisci: III Concorso Cav. Antonio Fanelli, 2019">
+            <div class="targa"><i class="vetro"></i><i class="base"></i>
+            <div class="att">
+              <img src="img/attestati/mamadunia.jpg" alt="Mama Dunia Edizioni" style="--x:7.8;--y:5.9;--w:20.3" loading="lazy">
+              <img src="img/attestati/casamemoria.jpg" alt="Casa Memoria Felicia e Peppino Impastato" style="--x:29;--y:4.9;--w:13.4" loading="lazy">
+              <p class="r md" style="--x:72.5;--y:6.8;--s:3.7">III° CONCORSO</p>
+              <p class="r md" style="--x:72.5;--y:14.6;--s:3.7">LETTERARIO</p>
+              <p class="r md" style="--x:72.5;--y:22.5;--s:3.7">CAV. ANTONIO FANELLI</p>
+              <img src="img/attestati/peppino.jpg" alt="Peppino Impastato" style="--x:9.8;--y:33.6;--w:25.9;mix-blend-mode:normal" loading="lazy">
+              <p class="r" style="--x:45;--y:37.6;--s:2.15;color:#7a2240;font-family:var(--serif);font-weight:650">La mafia</p>
+              <p class="r" style="--x:45.6;--y:40.9;--s:1.6;color:#7a2240;font-family:var(--serif);font-weight:650">uccide,</p>
+              <p class="r" style="--x:43.6;--y:44.1;--s:1.6;color:#7a2240;font-family:var(--serif);font-weight:650">il silenzio pure.</p>
+              <p class="r tm" style="--x:72.5;--y:35.2;--s:1.5">TERZO CLASSIFICATO</p>
+              <p class="r tm" style="--x:72.5;--y:38.9;--s:1.5">SEZIONE&nbsp; RACCONTI</p>
+              <p class="r md blu" style="--x:72.3;--y:49.3;--s:4.08">ELISABETTA CAROLLO</p>
+              <p class="r md" style="--x:72.7;--y:60.5;--s:4.0">ALMENO PER UN PO’</p>
+              <p class="sx tm" style="--x:12.4;--y:75.3;--s:1.45;font-style:italic">Cinisi (PA), 8 Maggio 2019</p>
+              <p class="r tm" style="--x:23;--y:83.4;--s:1.3;font-weight:400;font-style:italic">Giovanni&nbsp; Impastato</p>
+              <p class="r tm" style="--x:23;--y:86.4;--s:1.05;font-weight:400;font-style:italic">Presidente Giuria</p>
+              <p class="r arial" style="--x:51.8;--y:82.9;--s:1.3;font-weight:400;font-style:normal">Luisa Impastato</p>
+              <p class="r arial" style="--x:51.8;--y:85.7;--s:1.2;font-style:normal">Presidente Casa Memoria</p>
+              <p class="r arial" style="--x:82.5;--y:82.9;--s:1.3;font-weight:400;font-style:normal">Antonio Fanelli</p>
+              <p class="r arial" style="--x:82.5;--y:85.7;--s:1.2;font-style:normal">Presidente Mama Dunia</p>
+              <img src="img/attestati/firma-gimpastato.jpg" alt="" style="--x:14.2;--y:87.5;--w:16.6" loading="lazy">
+              <img src="img/attestati/firma-limpastato.jpg" alt="" style="--x:42.7;--y:87.2;--w:17.6" loading="lazy">
+              <img src="img/attestati/firma-fanelli.jpg" alt="" style="--x:73;--y:86;--w:17" loading="lazy">
+            </div></div></div>
+            <figcaption><b>III Concorso Cav. Antonio Fanelli · 2019</b><span data-lingua="it">Terzo posto, sezione racconti, con «Almeno per un po’». Cinisi</span><span data-lingua="en" hidden>Third place, short stories, with «Almeno per un po’». Cinisi</span> · <a href="img/attestati/orig-fanelli-2019.jpg" target="_blank" rel="noopener"><span data-lingua="it">originale</span><span data-lingua="en" hidden>original</span></a></figcaption>
+          </figure>
+
+          <figure class="premio">
+            <div class="guarda" role="button" tabindex="0" aria-label="Ingrandisci: IV Concorso Cav. Antonio Fanelli, 2021">
+            <div class="att" style="--ar:.707">
+              <img src="img/attestati/mamadunia.jpg" alt="Mama Dunia Edizioni" style="--x:12.4;--y:3.1;--w:23.2" loading="lazy">
+              <img src="img/attestati/casamemoria.jpg" alt="Casa Memoria Felicia e Peppino Impastato" style="--x:42.2;--y:3.1;--w:17.5" loading="lazy">
+              <img src="img/attestati/radio100.jpg" alt="Radio 100 passi" style="--x:67.1;--y:2.9;--w:15.9" loading="lazy">
+              <p class="r md" style="--x:50.5;--y:24.3;--s:4.53">IV° CONCORSO LETTERARIO</p>
+              <p class="r md" style="--x:50.5;--y:29.2;--s:4.53">CAV. ANTONIO FANELLI</p>
+              <p class="r md" style="--x:51.5;--y:33.5;--s:4.53">MAMA DUNIA EDIZIONI</p>
+              <p class="r md blu" style="--x:50.5;--y:40.7;--s:5.22">SEZIONE POESIA</p>
+              <p class="r md blu" style="--x:50.5;--y:46.9;--s:5.22">3° CLASSIFICATO</p>
+              <p class="r md" style="--x:50.5;--y:58.9;--s:5.15">ELISABETTA CAROLLO</p>
+              <p class="r md" style="--x:50.5;--y:63.7;--s:5.15">"ANGELI NERI"</p>
+              <p class="sx arial rosso" style="--x:4.8;--y:76.3;--s:1.9;color:#8c1f33">Francavilla Fontana, 28 Febbraio 2021</p>
+              <p class="r arial rosso" style="--x:81.5;--y:76.1;--s:1.9;font-style:normal;color:#8c1f33">Direttore Editoriale Mama Dunia</p>
+              <p class="r arial rosso" style="--x:81.5;--y:79.2;--s:1.9;font-style:normal;color:#8c1f33">Antonio Fanelli</p>
+              <img src="img/attestati/firma-fanelli.jpg" alt="" style="--x:67.6;--y:81.7;--w:24" loading="lazy">
+              <i class="molla n"></i><i class="molla s"></i><i class="molla o"></i><i class="molla e"></i>
+            </div></div>
+            <figcaption><b>IV Concorso Cav. Antonio Fanelli · 2021</b><span data-lingua="it">Terzo posto, sezione poesia, con «Angeli neri». Francavilla Fontana</span><span data-lingua="en" hidden>Third place, poetry, with «Angeli neri». Francavilla Fontana</span> · <a href="img/attestati/orig-fanelli-2021.jpg" target="_blank" rel="noopener"><span data-lingua="it">originale</span><span data-lingua="en" hidden>original</span></a></figcaption>
+          </figure>
+
+          <figure class="premio">
+            <div class="guarda" role="button" tabindex="0" aria-label="Ingrandisci: Una poesia per Ginevra, 2021">
+            <div class="att" style="--ar:.707">
+              <img src="img/attestati/mamadunia.jpg" alt="Mama Dunia Edizioni" style="--x:12.3;--y:5;--w:23" loading="lazy">
+              <img src="img/attestati/rompiamo.jpg" alt="Rompiamo il silenzio, centro antiviolenza" style="--x:42.2;--y:5.4;--w:18.6" loading="lazy">
+              <img src="img/attestati/tacco.jpg" alt="Gazzetta dal Tacco" style="--x:66.3;--y:6.2;--w:24.7" loading="lazy">
+              <p class="r md" style="--x:50.8;--y:26.2;--s:4.95">CONCORSO LETTERARIO</p>
+              <p class="r md" style="--x:50.8;--y:30.8;--s:4.81">"UNA POESIA PER GINEVRA"</p>
+              <p class="r md blu" style="--x:49.3;--y:41.5;--s:5.02">III° CLASSIFICATO</p>
+              <p class="r md blu" style="--x:49.5;--y:46.4;--s:4.97">SEZIONE RACCONTO</p>
+              <p class="r md rosa" style="--x:50.8;--y:53.7;--s:4.95">ELISABETTA CAROLLO</p>
+              <p class="r md rosa" style="--x:50.9;--y:60.8;--s:4.86">ALMENO PER UN PO’</p>
+              <p class="sx md rosa" style="--x:7;--y:74.5;--s:2.01;text-shadow:none">MARTINA FRANCA, 30/05/2021</p>
+              <img src="img/attestati/firma-santoro.jpg" alt="Presidente della giuria Cinzia Santoro" style="--x:62.2;--y:78.7;--w:31.9" loading="lazy">
+              <i class="molla n"></i><i class="molla s"></i><i class="molla o"></i><i class="molla e"></i>
+            </div></div>
+            <figcaption><b>Una poesia per Ginevra · 2021</b><span data-lingua="it">Terzo posto, sezione racconto, con «Almeno per un po’». Martina Franca</span><span data-lingua="en" hidden>Third place, short stories, with «Almeno per un po’». Martina Franca</span> · <a href="img/attestati/orig-ginevra-2021.jpg" target="_blank" rel="noopener"><span data-lingua="it">originale</span><span data-lingua="en" hidden>original</span></a></figcaption>
+          </figure>
+
+          <figure class="premio">
+            <div class="guarda" role="button" tabindex="0" aria-label="Ingrandisci: Premio Letterario Roccagloriosa, 2024">
+            <div class="att att-rocca" style="--ar:1.415">
+              <img src="img/attestati/effettodonna.jpg" alt="Effetto Donna" style="--x:41.5;--y:7;--w:17.9" loading="lazy">
+              <p class="r fi leggero" style="--x:49.5;--y:23.7;--s:2.75">Associazione Culturale Onlus Effetto Donna</p>
+              <img src="img/attestati/roccagloriosa.jpg" alt="Premio Letterario Roccagloriosa" style="--x:43.4;--y:27.2;--w:14" loading="lazy">
+              <p class="r fi" style="--x:50;--y:39.8;--s:4.03">Premio Letterario Roccagloriosa</p>
+              <p class="r fi leggero" style="--x:50.5;--y:44.3;--s:2.25">XI Edizione</p>
+              <p class="r fi" style="--x:51;--y:47.6;--s:3.31">Diploma di merito</p>
+              <p class="r fi" style="--x:51;--y:53.2;--s:3.29">Conferito a</p>
+              <p class="r fi" style="--x:51;--y:60.6;--s:4.91">Elisabetta Carollo</p>
+              <p class="r fi" style="--x:50.8;--y:67.2;--s:2.98">2° Premio sez. D – Racconto a tema ”La Donna” –</p>
+              <p class="sx pic" style="--x:11.5;--y:86.8;--s:1.08">Roccagloriosa 13 Luglio 2024</p>
+              <p class="r pic" style="--x:75.1;--y:86.6;--s:1.1">La Presidente della Giuria Tecnica</p>
+              <p class="r" style="--x:75.1;--y:88.3;--s:1.09;font-family:'Times New Roman',serif">Alessandra De Martino</p>
+              <i class="molla n"></i><i class="molla s"></i><i class="molla o"></i><i class="molla e"></i>
+            </div></div>
+            <figcaption><b>Premio Letterario Roccagloriosa · 2024</b><span data-lingua="it">Diploma di merito, secondo premio nel racconto a tema «La Donna»</span><span data-lingua="en" hidden>Certificate of merit, second prize for a short story on «La Donna»</span> · <a href="img/attestati/orig-roccagloriosa-2024.jpg" target="_blank" rel="noopener"><span data-lingua="it">originale</span><span data-lingua="en" hidden>original</span></a></figcaption>
+          </figure>
+
+          <figure class="premio">
+            <div class="guarda" role="button" tabindex="0" aria-label="Ingrandisci: Piccola Accademia di Poesia">
+            <div class="att att-pap" style="--ar:1.415">
+              <i class="bordo"></i>
+              <img src="img/attestati/pap.jpg" alt="Piccola Accademia di Poesia" style="--x:5.2;--y:3.8;--w:13.3;mix-blend-mode:normal" loading="lazy">
+              <p class="r ab" style="--x:50.3;--y:14.6;--s:4.03">ATTESTATO</p>
+              <p class="r ab" style="--x:50.3;--y:21.6;--s:3.83">DI PARTECIPAZIONE</p>
+              <p class="r os" style="--x:50.3;--y:30.3;--s:2.59;letter-spacing:-.01em">il presente attestato viene orgogliosamente rilasciato al poeta</p>
+              <p class="r ka" style="--x:51.3;--y:38.6;--s:3.2">Elisabetta Carollo</p>
+              <i class="linea" style="--x:29.2;--y:42.3;--w:42.5"></i>
+              <p class="r ro" style="--x:48.8;--y:49.4;--s:2.38">per aver frequentato e concluso il <b>Corso di Poesia</b></p>
+              <p class="r ka" style="--x:50.3;--y:54.5;--s:2.6">PAP1</p>
+              <i class="linea" style="--x:38.9;--y:57.4;--w:23.1"></i>
+              <p class="r ro" style="--x:50.3;--y:60.8;--s:2.38">presso la <b><i>Piccola Accademia di Poesia</i></b></p>
+              <img src="img/attestati/firma-mearini.jpg" alt="" style="--x:38.8;--y:65.7;--w:25.2" loading="lazy">
+              <i class="linea" style="--x:38.5;--y:73.2;--w:25"></i>
+              <p class="r ro" style="--x:50.3;--y:77.7;--s:2.33;font-weight:600">La direttrice e docente</p>
+              <p class="r os" style="--x:50.3;--y:83.5;--s:2.25">Elena Mearini</p>
+              <p class="r os" style="--x:87.6;--y:88;--s:2.1">la poesia è ovunque</p>
+              <i class="molla n"></i><i class="molla s"></i><i class="molla o"></i><i class="molla e"></i>
+            </div></div>
+            <figcaption><b>Piccola Accademia di Poesia</b><span data-lingua="it">Attestato del corso di poesia PAP1, con Elena Mearini</span><span data-lingua="en" hidden>Certificate for the PAP1 poetry course, with Elena Mearini</span> · <a href="img/attestati/orig-pap.jpg" target="_blank" rel="noopener"><span data-lingua="it">originale</span><span data-lingua="en" hidden>original</span></a></figcaption>
+          </figure>
+        </div>
+      </div>
+
       <div class="giochi">
         <article class="gioco scheda macchina entra">
           <h3 data-t="macchina.titolo"></h3>
@@ -215,6 +364,7 @@
   <div class="dentro"></div>
 </dialog>
 
+<dialog class="vista" id="vista" aria-label="Attestato"></dialog>
 <script src="js/contenuti.js"></script>
 <script src="js/sito.js"></script>
 </body>

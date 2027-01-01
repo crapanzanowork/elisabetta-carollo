@@ -1,0 +1,79 @@
+/* Sulla parete: gli attestati di Elisabetta ricostruiti dagli originali (foto e scansioni in img/attestati/orig-*).
+   Ogni foglio misura tutto in cqw, così resta uguale a qualsiasi dimensione. --x/--y sono il centro in % del foglio. */
+@font-face{font-family:"Rye";src:url(../font/att-rye.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"MedievalSharp";src:url(../font/att-medieval.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Oswald";src:url(../font/att-oswald.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Archivo Black";src:url(../font/att-archivo.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Fira Sans";src:url(../font/att-fira-italic.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:"Kalam";src:url(../font/att-kalam.woff2) format("woff2");font-display:swap}
+
+.parete{margin-top:var(--s9)}
+.parete .intesta{align-items:end}
+.parete .frecce{display:flex;gap:8px}
+.binario{display:flex;align-items:center;gap:clamp(24px,4vw,56px);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;
+  padding:var(--s6) max(4px,calc((100% - 100vw)/-2)) var(--s5);margin:0 calc((100% - 100vw)/2);scrollbar-width:thin;scroll-padding:0 var(--s5)}
+.binario:focus-visible{outline:2px solid var(--inchiostro);outline-offset:4px}
+.premio{flex:0 0 auto;margin:0;scroll-snap-align:center;display:grid;gap:14px;justify-items:center}
+.premio figcaption{font-size:14px;color:var(--grigio);text-align:center;max-width:min(88vw,520px);line-height:1.45}
+.premio figcaption b{display:block;color:var(--testo);font-weight:600;font-size:15px}
+.premio figcaption a{color:inherit;text-underline-offset:3px}
+.guarda{all:unset;cursor:zoom-in;display:block;border-radius:2px}
+.guarda:focus-visible{outline:2px solid var(--inchiostro);outline-offset:6px}
+
+/* il foglio, dentro una cornice a vetro con le mollette, come sulla parete */
+.att{--h:clamp(300px,36vw,470px);position:relative;container-type:inline-size;width:min(calc(var(--h) * var(--ar)),86vw);aspect-ratio:var(--ar);
+  background:#fdfcf8;color:#151515;overflow:hidden;box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 18px 40px -14px rgba(0,0,0,.55),0 3px 8px rgba(0,0,0,.3)}
+.att::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.22) 0,rgba(255,255,255,0) 28%,rgba(255,255,255,0) 62%,rgba(255,255,255,.1) 75%,rgba(255,255,255,0) 90%)}
+.att .molla{position:absolute;width:1.6cqw;height:4cqw;background:linear-gradient(90deg,#8d8d8d,#e9e9e9 45%,#9a9a9a);border-radius:.3cqw;z-index:2}
+.att .molla.n,.att .molla.s{width:4cqw;height:1.2cqw;left:calc(50% - 2cqw);background:linear-gradient(#8d8d8d,#e9e9e9 45%,#9a9a9a)}
+.att .molla.n{top:-.3cqw}.att .molla.s{bottom:-.3cqw}
+.att .molla.o{left:-.3cqw;top:calc(50% - 2cqw)}.att .molla.e{right:-.3cqw;top:calc(50% - 2cqw)}
+.att .r,.att .sx{position:absolute;top:calc(var(--y) * 1%);margin:0;white-space:nowrap;line-height:1;font-size:calc(var(--s) * 1cqw)}
+.att .r{left:calc(var(--x,50) * 1%);transform:translate(-50%,-50%);text-align:center}
+.att .sx{left:calc(var(--x) * 1%);transform:translateY(-50%)}
+.att img{position:absolute;left:calc(var(--x) * 1%);top:calc(var(--y) * 1%);width:calc(var(--w) * 1%);height:auto;mix-blend-mode:multiply;max-width:none}
+
+/* Mama Dunia: i concorsi Cav. Antonio Fanelli e Una poesia per Ginevra */
+.att .md{font-family:"Rye",var(--serif);font-style:italic;letter-spacing:-.02em;color:#c8102e;text-shadow:.03em .05em 0 rgba(70,0,10,.45)}
+.att .md.blu{color:#161b33;text-shadow:.03em .05em 0 rgba(0,0,0,.35)}
+.att .md.rosa{color:#d53a55;text-shadow:.02em .04em 0 rgba(90,0,20,.35)}
+.att .arial{font-family:Arial,Helvetica,sans-serif;font-weight:700;font-style:italic}
+.att .rosso{color:#b5122b}
+
+/* Il Federiciano */
+.att-federiciano{background:radial-gradient(120% 90% at 50% 40%,#fbf8f4 0,#efebe6 100%)}
+.att-federiciano .med{font-family:"MedievalSharp",var(--serif);font-weight:700}
+.att-federiciano .bk{font-family:var(--serif);font-weight:700;font-variation-settings:"SOFT" 100,"WONK" 0}
+.att-federiciano .castello{opacity:.85;-webkit-mask-image:radial-gradient(ellipse 70% 62% at 45% 62%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 70% 62% at 45% 62%,#000 40%,transparent 100%)}
+
+/* La targa di vetro del 2019 */
+.targa{--ar:1.78;position:relative;width:min(calc(var(--h,clamp(300px,36vw,470px)) * 1.78),86vw);container-type:inline-size;aspect-ratio:1.78}
+.targa .vetro{position:absolute;inset:0 3% 9% 3%;background:linear-gradient(100deg,rgba(190,225,215,.35),rgba(230,250,245,.12) 40%,rgba(190,225,215,.28));border:.5cqw solid rgba(170,215,200,.55);box-shadow:0 0 0 .2cqw rgba(255,255,255,.25) inset}
+.targa .base{position:absolute;left:0;right:0;bottom:0;height:11%;background:linear-gradient(rgba(215,240,232,.55),rgba(150,200,185,.5));clip-path:polygon(6% 0,94% 0,100% 100%,0 100%);box-shadow:0 14px 28px -10px rgba(0,0,0,.6)}
+.targa .att{position:absolute;left:8%;top:8%;width:84%;--ar:1.62;box-shadow:0 2px 6px rgba(0,0,0,.35);
+  background:linear-gradient(100deg,#c9ccd2 0,#eef0f3 30%,#d7dae0 55%,#f4f5f7 75%,#cfd2d8 100%)}
+.targa .att::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,rgba(0,0,0,.025) 1px 2px)}
+.targa .att .md.blu{color:#1f3aa0}
+.targa .tm{font-family:"Times New Roman",Times,serif;font-weight:700}
+
+/* Premio Letterario Roccagloriosa */
+.att-rocca{background:radial-gradient(130% 100% at 45% 35%,#fbfaf7 0,#ecebe8 100%)}
+.att-rocca .fi{font-family:"Fira Sans",var(--sans);font-style:italic;font-weight:600;color:#17121a;text-shadow:.03em .04em .02em rgba(0,0,0,.35)}
+.att-rocca .fi.leggero{font-weight:400;font-family:"Instrument Sans",var(--sans);text-shadow:none}
+.att-rocca .pic{font-family:"Instrument Sans",var(--sans);color:#222}
+
+/* Piccola Accademia di Poesia */
+.att-pap{background:#fcfcfb}
+.att-pap .bordo{position:absolute;inset:2.5% 1.5% 4% 4%;border:.14cqw solid #222}
+.att-pap .ab{font-family:"Archivo Black",var(--sans);color:#1b1b1b;letter-spacing:.01em}
+.att-pap .os{font-family:"Oswald",var(--sans);font-weight:600;color:#1b1b1b}
+.att-pap .ka{font-family:"Kalam",var(--mano);color:#1f6b50}
+.att-pap .ro{font-family:Roboto,"Helvetica Neue",Arial,sans-serif;color:#111}
+.att-pap .linea{position:absolute;height:.12cqw;background:#222;top:calc(var(--y) * 1%);left:calc(var(--x) * 1%);width:calc(var(--w) * 1%)}
+
+/* vista grande */
+.vista{border:0;padding:0;background:transparent;max-width:none;max-height:none;overflow:visible}
+.vista::backdrop{background:rgba(12,8,7,.86)}
+.vista .att,.vista .targa{--h:min(84vh,calc(92vw / var(--ar)))}
+.vista .chiudi{position:fixed;top:16px;right:16px}
+@media (prefers-reduced-motion:no-preference){.binario{scroll-behavior:smooth}}

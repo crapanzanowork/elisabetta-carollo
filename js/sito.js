@@ -318,6 +318,18 @@ disegnatori.push(jekyll);
 // lavori, Prima e dopo, servizi, percorso, magazine e contatti: li scrive Elisabetta dalla scrivania
 fetch('dati/lavoro.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { Object.assign(S, d); contatti(); jekyll(); rivista() });
 
+/* ───── Sulla parete: frecce e vista grande degli attestati ───── */
+{
+  const b = $('#parete'), v = $('#vista');
+  if (b) {
+    const passo = d => b.scrollBy({ left: d * b.clientWidth * .8 });
+    $('#parete-prima').onclick = () => passo(-1); $('#parete-dopo').onclick = () => passo(1);
+    const apri = g => { v.innerHTML = `<button class="tondo chiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>` + g.innerHTML; v.showModal() };
+    $$('.guarda', b).forEach(g => { g.onclick = () => apri(g); g.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); apri(g) } } });
+    v.onclick = () => v.close();
+  }
+}
+
 /* ───── Una notizia, sei voci ───── */
 let voce = 1, giroVoce = 0;
 function toni() {
