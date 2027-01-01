@@ -58,22 +58,46 @@
     "link": "https://www.crapanzano.work/natale/",
     "coppie": [
       {
-        "titolo": "Odio le foto di gruppo",
-        "prima": "Poi un Natale qualcuno manca, e quella foto storta diventa l’unica in cui ci siete ancora tutti.",
-        "dopo": "Un Natale la riguardi e qualcuno non c’è più. Cerchi il suo sorriso in quella foto che proprio non volevi fare.\nÈ l’unica in cui ci siete ancora tutti.",
-        "perche": "Ho messo chi legge dentro il gesto: riguardare la foto, cercare un sorriso. L’ultima frase l’ho staccata, così arriva da sola."
+        "titolo": {
+          "it": "Odio le foto di gruppo"
+        },
+        "prima": {
+          "it": "Poi un Natale qualcuno manca, e quella foto storta diventa l’unica in cui ci siete ancora tutti."
+        },
+        "dopo": {
+          "it": "Un Natale la riguardi e qualcuno non c’è più. Cerchi il suo sorriso in quella foto che proprio non volevi fare.\nÈ l’unica in cui ci siete ancora tutti."
+        },
+        "perche": {
+          "it": "Ho messo chi legge dentro il gesto. Riguardare la foto, cercare un sorriso, accorgersi che qualcuno non c’è più. L’obiettivo era far sì che chi legge il copy si riconoscesse in quel momento, perché quasi tutti abbiamo una foto che non volevamo fare e che col tempo ha cambiato significato. La foto di gruppo smette così di essere soltanto una foto. Diventa l’unica in cui ci siamo ancora tutti. L’ultima frase l’ho lasciata da sola perché, dopo averla letta, ci si ferma. Proprio come davanti a quella foto."
+        }
       },
       {
-        "titolo": "Le foto di Natale non servono",
-        "prima": "Fino al giorno in cui cerchi la voce di qualcuno e trovi solo un video storto di sette secondi. Lo guardi cento volte.",
-        "dopo": "Fino al giorno in cui cerchi una voce che non puoi più chiamare e trovi un video mosso di sette secondi. E desideri solo continuare a riempire la stanza di quella voce, sette secondi alla volta.",
-        "perche": "Guardare un video cento volte racconta un gesto. Io volevo far sentire quella voce che riempie la stanza, e ho ripreso i sette secondi in chiusura, come un ritmo."
+        "titolo": {
+          "it": "Le foto di Natale non servono"
+        },
+        "prima": {
+          "it": "Fino al giorno in cui cerchi la voce di qualcuno e trovi solo un video storto di sette secondi. Lo guardi cento volte."
+        },
+        "dopo": {
+          "it": "Fino al giorno in cui cerchi una voce che non puoi più chiamare e trovi un video mosso di sette secondi. E desideri solo continuare a riempire la stanza di quella voce, sette secondi alla volta."
+        },
+        "perche": {
+          "it": "Ho cambiato “Le foto di Natale non servono” in “I video di Natale non servono” perché il cuore del testo non è un’immagine ferma, ma una voce che torna nella stanza. Una foto custodisce un volto, un video conserva anche il movimento, il suono e quel modo unico di esserci. Quel momento registrato non sarà mai uguale a un altro. Per quanto si possa ripetere una scena, quel preciso istante resterà per sempre così, irripetibile e non replicabile, nemmeno volendo. Per questo il titolo doveva promettere la stessa cosa che altrimenti il copy avrebbe in qualche modo smentito.\nGuardare un video cento volte racconta un gesto. Io volevo far sentire quella voce che riempie la stanza e ho ripreso i sette secondi in chiusura, come un ritmo. Anche il numero cento non mi convinceva. A livello psicologico mi sembrava troppo preconfezionato, quasi una misura già pronta per dire quanto una cosa ci manca. Ho preferito puntare sui sette secondi, investirli di valore e far risuonare la loro importanza. Quei video sembrano inutili finché non diventano l’unico modo per riascoltare qualcuno, sette secondi alla volta."
+        }
       },
       {
-        "titolo": "Non rispondo al telefono",
-        "prima": "Tranne quando chiama la nonna. Un giorno vorrai avere salvato la sua voce.",
-        "dopo": "Tranne quando chiama la nonna. Registra quel “hai mangiato?”, un giorno vorrai risentirlo.",
-        "perche": "Al posto di «la sua voce» c’è una domanda che fanno tutte le nonne. È più concreta, e ognuno ci sente la propria."
+        "titolo": {
+          "it": "Non rispondo al telefono"
+        },
+        "prima": {
+          "it": "Tranne quando chiama la nonna. Un giorno vorrai avere salvato la sua voce."
+        },
+        "dopo": {
+          "it": "Tranne quando chiama la nonna. Registra quel “hai mangiato?”, un giorno vorrai risentirlo."
+        },
+        "perche": {
+          "it": "Per questo copy ho scelto “hai mangiato?” perché è una domanda che fanno tutte le nonne e in cui chiunque può rispecchiarsi. Non è una frase speciale, ed è proprio questa la sua forza. Racchiude un modo di prendersi cura, di preoccuparsi e di dire ti voglio bene senza dirlo davvero. Oggi può sembrare solo una domanda ripetuta, quasi scontata. Un giorno, invece, potrebbe diventare la voce che si desidera risentire più di ogni altra. Per questo ho invitato a registrarla, perché anche le parole più semplici possono diventare preziose quando non possiamo più ascoltarle dal vivo"
+        }
       }
     ]
   },
