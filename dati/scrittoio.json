@@ -174,11 +174,10 @@
     "testo": {
       "it": "A te, Utterson,\n\nse hai letto la mia presentazione, sai già che qui convivono la Dottoressa Jekyll e Mrs. Hyde, e a ogni Jekyll che si rispetti serve un Utterson a cui raccontare la verità. Quindi per me, da oggi, Utterson sei tu, che tu sia uomo o donna, perché certi ruoli da confidente non hanno bisogno di etichette.\n\nNel romanzo di Stevenson, Utterson è un uomo posato, discreto, uno che osserva molto, giudica poco e sa custodire anche i segreti più scomodi. È esattamente lo spirito con cui ti accolgo qui, anche se non ti chiederò di mantenere la stessa serietà vittoriana mentre mi leggi, soprattutto quando a prendere la penna sarà la mia Mrs. Hyde.\n\nHo scelto di inaugurare questa sezione scrivendoti come si fa con un vecchio amico di penna, lontano dalla fretta dei contenuti mordi e fuggi. Qui dentro troverai riflessioni raccolte lungo la strada, osservazioni sul mondo che ci circonda e quei pensieri che di solito restano chiusi in un cassetto finché non si incontra qualcuno disposto ad ascoltare davvero.\n\nMettiti pure comodo o comoda, prenditi il tuo tempo e buona lettura. Quando vorrai, sai dove trovarmi per rispondere.\n\nA presto,\nElisabetta"
     },
-    "perche": {
-      "it": "È la lettera che apre i pensieri: da qui in poi li scrivo tutti così, come lettere.",
-      "en": "This is the letter that opens my thoughts: from here on I write them all this way, as letters. Available in Italian only."
-    },
-    "pubblicato": true
+    "pubblicato": true,
+    "epoca": {
+      "it": "A te, Utterson,\n\nse hai già letto la mia presentazione, saprai che in queste stanze convivono la Dottoressa Jekyll e Mrs Hyde, e che a ogni Jekyll che si rispetti occorre un Utterson a cui confidare la verità. Da oggi, dunque, Utterson sarai tu, che tu sia uomo o donna, poiché certi ruoli da confidente non abbisognano di etichette.\n\nNel romanzo di Stevenson, Utterson è uomo posato e discreto, avvezzo a osservare molto, giudicare poco e custodire anche i segreti più scomodi. È con questo spirito che ti accolgo qui, benché non ti chieda di mantenere la medesima serietà vittoriana mentre mi leggi, soprattutto quando a impugnare la penna sarà la mia Mrs Hyde.\n\nHo scelto di inaugurare questa sezione scrivendoti come si conviene con un vecchio amico di penna, lontano dalla fretta di quei pensieri effimeri che oggi attraversano l’etere e svaniscono prima ancora di lasciare traccia. Qui troverai riflessioni raccolte lungo il cammino, osservazioni sul mondo che ci circonda e quei pensieri che di solito restano chiusi in un cassetto, finché non si incontra qualcuno disposto ad ascoltare davvero.\n\nAccomodati pure presso il focolare, concediti il tempo che queste pagine richiedono e lasciati condurre dalla lettura. Quando sentirai il desiderio di rispondermi, saprai dove indirizzare le tue parole.\n\nCon cordiale attesa,\nElisabetta"
+    }
   },
   {
     "id": "mare",
