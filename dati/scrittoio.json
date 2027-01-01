@@ -1,5 +1,19 @@
 [
   {
+    "id": "angeli-neri",
+    "tipo": "poesia",
+    "titolo": {
+      "it": "Angeli Neri"
+    },
+    "testo": {
+      "it": "Che senso ha la vita di noi esseri mortali,\nchiusi nell’oltretomba terreno,\nove ogni lacrima giunge al suolo come un macigno\ncolmo della tristezza più oscura,\ne di gioie sommerse dal pianto di angeli neri.\nQuando il sole tornerà\na nutrire con i suoi raggi\nla terra spenta dalle banalità di questi giorni?\nCantati dagli angeli neri con la voce muta dal pianto.\nQual è la chiave dei portali del cielo?\nOve lo spirito regna sovrano\ne gli astri si ricongiungono alla loro essenza divina.\nGli angeli neri sussurrano,\ncon un fil di voce, l’agonia di un cuore straziato,\ntrafitto dal tormento\ndi un disinganno inatteso\nper la cruenta perdita di un soffio mortale.\nE il gelo assidera l’animo macchiato di colui che\ncela dietro uno sguardo spiacente,\nl’atroce vendetta inflitta,\naccecato dall’ira di un cuore spezzato.\n\nElisabetta Carollo\n\nSe questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
+    },
+    "pubblicato": true,
+    "perche": {
+      "it": "Ci sono momenti in cui la vita sembra già una tomba. Siamo mortali, chiusi in giorni che si ripetono tra banalità e tristezza, e anche le gioie sembrano affogare nel pianto. Gli angeli neri sono le voci di quel dolore. Cantano senza voce, sussurrano appena, ma non ci lasciano mai davvero in pace.\nMi chiedo quando tornerà il sole a dare vita a una terra che sembra spenta e dove si trovi la chiave per aprire i portali del cielo. Forse cerchiamo lassù ciò che qui non riusciamo a trovare, un luogo in cui lo spirito possa tornare alla sua essenza e la morte non abbia l’ultima parola.\nPoi il dolore diventa una ferita precisa. Una perdita crudele e inattesa spezza un cuore e l’ira prende il posto della disperazione. Chi si vendica può nascondersi dietro uno sguardo dispiaciuto, ma dentro resta macchiato e congelato.\nPerché la vendetta non restituisce la vita perduta. Aggiunge soltanto altro gelo a un cuore già spezzato."
+    }
+  },
+  {
     "id": "anima-apparente",
     "tipo": "poesia",
     "titolo": {
