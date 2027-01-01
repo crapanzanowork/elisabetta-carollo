@@ -72,8 +72,8 @@
 .att-pap .linea{position:absolute;height:.12cqw;background:#222;top:calc(var(--y) * 1%);left:calc(var(--x) * 1%);width:calc(var(--w) * 1%)}
 
 /* vista grande */
-.vista{border:0;padding:0;background:transparent;max-width:none;max-height:none;overflow:visible}
-.vista::backdrop{background:rgba(12,8,7,.86)}
-.vista .att,.vista .targa{--h:min(84vh,calc(92vw / var(--ar)))}
-.vista .chiudi{position:fixed;top:16px;right:16px}
+.vista-att{border:0;padding:0;background:transparent;max-width:none;max-height:none;overflow:visible}
+.vista-att::backdrop{background:rgba(12,8,7,.86)}
+.vista-att .att,.vista-att .targa{--h:min(84vh,calc(92vw / var(--ar)))}
+.vista-att .chiudi{position:fixed;top:16px;right:16px}
 @media (prefers-reduced-motion:no-preference){.binario{scroll-behavior:smooth}}
