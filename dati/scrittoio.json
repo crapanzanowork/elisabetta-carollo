@@ -1,5 +1,19 @@
 [
   {
+    "id": "anima-apparente",
+    "tipo": "poesia",
+    "titolo": {
+      "it": "Anima apparente"
+    },
+    "testo": {
+      "it": "Oscuri segreti riavvolgono il nastro\nmatrici di un infausto destino.\nFrammenti di voce rotta\nsi fanno strada fra miti ricordi\nche sbiadiscono, immobili.\nCome un’istantanea\nscattata in un tempo lontano\nrivedo lo spettro di chi ero\nma nello specchio nemmeno l’ombra di chi sono.\n\nElisabetta Carollo\n\n​Se questo testo ti ha colpito e vuoi condividerlo, fallo pure citando Elisabetta Carollo e linkando questa pagina. Non è consentito modificarlo né utilizzarlo a fini commerciali."
+    },
+    "pubblicato": true,
+    "perche": {
+      "it": "La poesia racconta un passato che continua a tornare, come un nastro riavvolto dai segreti rimasti nascosti. Quei segreti sembrano aver segnato il destino e riaffiorano attraverso frammenti di voce e ricordi lontani: immagini sempre più sbiadite, ma ancora immobili nella memoria.\n\nCome guardando una vecchia istantanea, la voce poetica rivede la persona che è stata, ormai ridotta a uno spettro. Il dolore più profondo arriva però nel presente: davanti allo specchio non riesce a riconoscersi e non trova nemmeno l’ombra di chi è diventata. L’anima, così, resta soltanto apparente: visibile nel ricordo, inafferrabile nella realtà."
+    }
+  },
+  {
     "id": "apocalypto",
     "tipo": "poesia",
     "titolo": {
